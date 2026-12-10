@@ -254,10 +254,13 @@ int HandleFlags(int argc, char*argv[])
 	 handle_ia(-meteorfrequency     ,MeteorFrequency                  );
 	 handle_ia(-moon                ,Moon                             );
 	 handle_ia(-mooncolor           ,MoonColor                        );
+	 handle_ia(-earthns             ,EarthNS                          );
 	 handle_ia(-moonspeed           ,MoonSpeed                        );
 	 handle_ia(-moonx               ,MoonX                            );
 	 handle_ia(-moony               ,MoonY                            );
 	 handle_ia(-moonsize            ,MoonSize                         );
+	 handle_ia(-moonphase           ,MoonPhase                        );
+	 handle_ia(-sunposition         ,SunPosition                      );
 	 handle_ia(-halo                ,Halo                             );
 	 handle_ia(-halobrightness      ,HaloBright                       );
 	 handle_im(-offsets             ,OffsetS                          );

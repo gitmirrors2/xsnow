@@ -1,14 +1,14 @@
 # # Sometimes the translations contain rubbish, please replace them.
-# # 'abc_1000' Xscreensaver
-# # 'abc_1001' Rick Jansen
-# # 'abc_1002' XsnoW
-# # 'abc_1003' xsnow
-# # 'abc_1004' xscreensaver
-# # 'abc_1005' %l#x
-# # 'abc_1006' Xsnow
-# # 'abc_1007' XSNOW
-# # 'abc_1008' &#8195;
-# # 'abc_1009' \n
+# # 'abc_1000' xscreensaver
+# # 'abc_1001' XsnoW
+# # 'abc_1002' XSNOW
+# # 'abc_1003' Xscreensaver
+# # 'abc_1004' \n
+# # 'abc_1005' Xsnow
+# # 'abc_1006' &#8195;
+# # 'abc_1007' %l#x
+# # 'abc_1008' xsnow
+# # 'abc_1009' Rick Jansen
 # Language for xsnow
 # Copyright (C) 2023 Willem Vermin
 # Willem Vermin <wvermin@gmail.com>, 2023
@@ -18,9 +18,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: xsnow-3.9.1~pre05\n"
-"Report-Msgid-Bugs-To: Willem Vermin wvermin@gmail.com\n"
-"POT-Creation-Date: 2026-10-19 15:02+0200\n"
-"PO-Revision-Date: 2026-10-19 15:02+0200\n"
+"Report-Msgid-Bugs-To: wvermin@gmail.com\n"
+"POT-Creation-Date: 2026-11-28 15:27+0100\n"
+"PO-Revision-Date: 2026-11-28 15:27+0100\n"
 "Last-Translator: Willem Vermin wvermin@gmail.com\n"
 "Language-Team: None\n"
 "Language: fi\n"
@@ -604,8 +604,8 @@ msgstr "Kierto:"
 msgid ""
 "Rotation speed of snow flakes: the higher the faster.\n"
 "Flag: -flakerotation"
-msgstr "Lumihiutaleiden pyörimisnopeus: mitä suurempi, sitä "
-"nopeampi.\n"
+msgstr ""
+"Lumihiutaleiden pyörimisnopeus: mitä suurempi, sitä nopeampi.\n"
 "Flag: -flakerotation"
 
 msgid "Snow"
@@ -1082,8 +1082,12 @@ msgstr ""
 msgid "Position:"
 msgstr "Asema:"
 
-msgid "X-position:"
-msgstr "X-asento:"
+msgid ""
+"Vertical position of moon if speed equals 0.\n"
+"Flag: -moony"
+msgstr ""
+"Kuun pystysuuntainen sijainti, jos nopeus on 0.\n"
+"Flag: -moony"
 
 msgid "Y-position"
 msgstr "Y-asento"
@@ -1095,12 +1099,35 @@ msgstr ""
 "Kuun sijainti vaakasuunnassa, jos nopeus on 0.\n"
 "Flag: -moonx"
 
+msgid "X-position:"
+msgstr "X-asento:"
+
 msgid ""
-"Vertical position of moon if speed equals 0.\n"
-"Flag: -moony"
+"Phase of moon.\n"
+"Flag: -moonphase"
 msgstr ""
-"Kuun pystysuuntainen sijainti, jos nopeus on 0.\n"
-"Flag: -moony"
+"Kuun vaihe.\n"
+"Flag: -moonphase"
+
+msgid "&#127764; &#127763; &#127762;"
+msgstr "&#127764; &#127763; &#127762;"
+
+msgid "&#127769;"
+msgstr "&#127769;"
+
+msgid ""
+"Postion of sun.\n"
+"Flags: -sunposition"
+msgstr ""
+"Auringon sijainti.\n"
+"Flags: -sunposition"
+
+msgid ""
+"Choose north or south hemisphere.\n"
+"Flags: -moonns"
+msgstr ""
+"Valitse pohjoinen tai eteläinen pallonpuolisko.\n"
+"Flags: -moonns"
 
 msgid "Celestials"
 msgstr "Taivaalliset"

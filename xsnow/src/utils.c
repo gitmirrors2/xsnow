@@ -247,11 +247,11 @@ void rgba2color(GdkRGBA *c, char **s)
 void Thanks(void)
 {
    if (global.HaltedByInterrupt)
-      printf(_("\nXsnow: Caught signal %d\n"),global.HaltedByInterrupt);
+      fprintf(stderr,_("\nXsnow: Caught signal %d\n"),global.HaltedByInterrupt);
    if (strlen(global.Message))
-      printf("\n%s\n",global.Message);
-   printf(_("\nThanks for using xsnow\n"));
-   fflush(stdout);
+      fprintf(stderr,"\n%s\n",global.Message);
+   fprintf(stderr,_("\nThanks for using xsnow\n"));
+   fflush(stderr);
 }
 
 int ScaleChanged(int *prevscale)

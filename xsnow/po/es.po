@@ -1,14 +1,14 @@
 # # Sometimes the translations contain rubbish, please replace them.
-# # 'abc_1000' XsnoW
-# # 'abc_1001' XSNOW
+# # 'abc_1000' \n
+# # 'abc_1001' Xsnow
 # # 'abc_1002' Rick Jansen
-# # 'abc_1003' xscreensaver
-# # 'abc_1004' %l#x
-# # 'abc_1005' Xsnow
+# # 'abc_1003' %l#x
+# # 'abc_1004' xsnow
+# # 'abc_1005' XSNOW
 # # 'abc_1006' &#8195;
-# # 'abc_1007' xsnow
+# # 'abc_1007' XsnoW
 # # 'abc_1008' Xscreensaver
-# # 'abc_1009' \n
+# # 'abc_1009' xscreensaver
 # Language for xsnow
 # Copyright (C) 2023 Willem Vermin
 # This file is distributed under the same license as the xsnow package.
@@ -17,9 +17,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: xsnow-3.9.1~pre05\n"
-"Report-Msgid-Bugs-To: Willem Vermin wvermin@gmail.com\n"
-"POT-Creation-Date: 2026-10-19 15:02+0200\n"
-"PO-Revision-Date: 2026-10-19 15:02+0200\n"
+"Report-Msgid-Bugs-To: wvermin@gmail.com\n"
+"POT-Creation-Date: 2026-11-28 15:27+0100\n"
+"PO-Revision-Date: 2026-11-28 15:27+0100\n"
 "Last-Translator: Willem Vermin wvermin@gmail.com\n"
 "Language-Team: None\n"
 "Language: es\n"
@@ -617,8 +617,8 @@ msgstr "Rotación:"
 msgid ""
 "Rotation speed of snow flakes: the higher the faster.\n"
 "Flag: -flakerotation"
-msgstr "Velocidad de rotación de los copos de nieve: cuanto mayor, "
-"más rápido.\n"
+msgstr ""
+"Velocidad de rotación de los copos de nieve: cuanto mayor, más rápido.\n"
 "Flag: -flakerotation"
 
 msgid "Snow"
@@ -1117,8 +1117,12 @@ msgstr ""
 msgid "Position:"
 msgstr "Posición:"
 
-msgid "X-position:"
-msgstr "Posición X:"
+msgid ""
+"Vertical position of moon if speed equals 0.\n"
+"Flag: -moony"
+msgstr ""
+"Posición vertical de la luna si la velocidad es igual a 0.\n"
+"Flag: -moony"
 
 msgid "Y-position"
 msgstr "Posición Y"
@@ -1130,12 +1134,35 @@ msgstr ""
 "Posición horizontal de la luna si la velocidad es igual a 0.\n"
 "Flag: -moonx"
 
+msgid "X-position:"
+msgstr "Posición X:"
+
 msgid ""
-"Vertical position of moon if speed equals 0.\n"
-"Flag: -moony"
+"Phase of moon.\n"
+"Flag: -moonphase"
 msgstr ""
-"Posición vertical de la luna si la velocidad es igual a 0.\n"
-"Flag: -moony"
+"Fase de la luna.\n"
+"Flag: -moonphase"
+
+msgid "&#127764; &#127763; &#127762;"
+msgstr "&#127764; &#127763; &#127762;"
+
+msgid "&#127769;"
+msgstr "&#127769;"
+
+msgid ""
+"Postion of sun.\n"
+"Flags: -sunposition"
+msgstr ""
+"Posición del sol.\n"
+"Flags: -sunposition"
+
+msgid ""
+"Choose north or south hemisphere.\n"
+"Flags: -moonns"
+msgstr ""
+"Elija hemisferio norte o sur.\n"
+"Flags: -moonns"
 
 #
 msgid "Celestials"

@@ -1,3 +1,8 @@
+version 3.9.11
+	01: moon.c (and some others): implement moon phase
+	            implement flipping moon to accoumodate Aussies
+	    doit.h: change default bird color
+
 version 3.9.10
 	01: Again! some adaptions on determining the size of the transparent
 	    click-through window. Problem was that transparent panels loose

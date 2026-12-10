@@ -275,6 +275,7 @@ int setvaria(GtkWidget *widget)
    P("setvaria %p %p %d\n",p, (void *)widget,(int)(p - &something[0]));
 
 
+   // Make the window click-through:
    GdkWindow *gdk_window1 = gtk_widget_get_window(widget);
    const int Usepassthru = 0;
    if(Usepassthru)

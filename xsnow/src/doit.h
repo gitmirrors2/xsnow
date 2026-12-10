@@ -84,6 +84,9 @@
    DOIT_I(MoonY                ,20         ,20         ) \
    DOIT_I(MoonSize             ,100        ,100        ) \
    DOIT_I(MoonColor            ,0          ,0          ) \
+   DOIT_I(EarthNS              ,0          ,0          ) \
+   DOIT_I(MoonPhase            ,50         ,50         ) \
+   DOIT_I(SunPosition          ,0          ,0          ) \
    DOIT_I(NoFluffy             ,0          ,0          ) \
    DOIT_I(NoKeepSBot           ,0          ,0          ) \
    DOIT_I(NoKeepSnow           ,0          ,0          ) \
@@ -144,7 +147,7 @@
    DOIT_I(ShowBirds            ,1   ,0  ) \
    DOIT_I(ViewingDistance      ,40  ,40 ) \
    \
-   DOIT_S(BirdsColor           ,"#361A07" ,"#361A07") \
+   DOIT_S(BirdsColor           ,"#A0A0A0" ,"#A0A0A0") \
    DOIT_S(BackgroundFile       ," "        ," ") \
    DOIT_I(BlackBackground      ,0   ,0 )  \
    \

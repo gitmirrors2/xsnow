@@ -1,20 +1,20 @@
 # # Sometimes the translations contain rubbish, please replace them.
-# # 'abc_1000' Xsnow
+# # 'abc_1000' xsnow
 # # 'abc_1001' Rick Jansen
-# # 'abc_1002' XsnoW
-# # 'abc_1003' &#8195;
-# # 'abc_1004' xscreensaver
-# # 'abc_1005' XSNOW
-# # 'abc_1006' \n
-# # 'abc_1007' xsnow
-# # 'abc_1008' %l#x
-# # 'abc_1009' Xscreensaver
+# # 'abc_1002' %l#x
+# # 'abc_1003' \n
+# # 'abc_1004' Xsnow
+# # 'abc_1005' Xscreensaver
+# # 'abc_1006' xscreensaver
+# # 'abc_1007' XSNOW
+# # 'abc_1008' XsnoW
+# # 'abc_1009' &#8195;
 msgid ""
 msgstr ""
 "Project-Id-Version: xsnow-3.8.6\n"
 "Report-Msgid-Bugs-To: Willem Vermin wvermin@gmail.com\n"
-"POT-Creation-Date: 2026-10-19 15:02+0200\n"
-"PO-Revision-Date: 2026-10-19 15:02+0200\n"
+"POT-Creation-Date: 2026-11-28 15:27+0100\n"
+"PO-Revision-Date: 2026-11-28 15:27+0100\n"
 "Last-Translator: Willem Vermin wvermin@gmail.com\n"
 "Language-Team: None\n"
 "Language: zh\n"
@@ -584,7 +584,8 @@ msgstr "旋转："
 msgid ""
 "Rotation speed of snow flakes: the higher the faster.\n"
 "Flag: -flakerotation"
-msgstr "雪花旋转速度：越高越快\n"
+msgstr ""
+"雪花旋转速度：越高越快\n"
 "Flag: -flakerotation"
 
 msgid "Snow"
@@ -1056,8 +1057,12 @@ msgstr ""
 msgid "Position:"
 msgstr "位置："
 
-msgid "X-position:"
-msgstr "X 位置："
+msgid ""
+"Vertical position of moon if speed equals 0.\n"
+"Flag: -moony"
+msgstr ""
+"如果速度等于 0，月球的垂直位置。\n"
+"Flag: -moony"
 
 msgid "Y-position"
 msgstr "Y 位置"
@@ -1069,12 +1074,32 @@ msgstr ""
 "如果速度等于 0，月球的水平位置。\n"
 "Flag: -moonx"
 
+msgid "X-position:"
+msgstr "X 位置："
+
 msgid ""
-"Vertical position of moon if speed equals 0.\n"
-"Flag: -moony"
-msgstr ""
-"如果速度等于 0，月球的垂直位置。\n"
-"Flag: -moony"
+"Phase of moon.\n"
+"Flag: -moonphase"
+msgstr "月相。\n"
+"Flag: -moonphase"
+
+msgid "&#127764; &#127763; &#127762;"
+msgstr "&#127764; &#127763; &#127762;"
+
+msgid "&#127769;"
+msgstr "&#127769;"
+
+msgid ""
+"Postion of sun.\n"
+"Flags: -sunposition"
+msgstr "太阳的位置。\n"
+"Flags: -sunposition"
+
+msgid ""
+"Choose north or south hemisphere.\n"
+"Flags: -moonns"
+msgstr "选择北半球或南半球。\n"
+"Flags: -moonns"
 
 msgid "Celestials"
 msgstr "天体"

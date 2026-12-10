@@ -1,14 +1,14 @@
 # # Sometimes the translations contain rubbish, please replace them.
-# # 'abc_1000' Rick Jansen
-# # 'abc_1001' %l#x
-# # 'abc_1002' XsnoW
+# # 'abc_1000' xscreensaver
+# # 'abc_1001' XSNOW
+# # 'abc_1002' Xsnow
 # # 'abc_1003' &#8195;
 # # 'abc_1004' xsnow
-# # 'abc_1005' Xsnow
+# # 'abc_1005' Xscreensaver
 # # 'abc_1006' \n
-# # 'abc_1007' XSNOW
-# # 'abc_1008' xscreensaver
-# # 'abc_1009' Xscreensaver
+# # 'abc_1007' Rick Jansen
+# # 'abc_1008' XsnoW
+# # 'abc_1009' %l#x
 # Language for xsnow
 # Copyright (C) 2023 Willem Vermin
 # Willem Vermin <wvermin@gmail.com>, 2023
@@ -19,8 +19,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xsnow-3.9.1~pre05\n"
 "Report-Msgid-Bugs-To: Willem Vermin wvermin@gmail.com\n"
-"POT-Creation-Date: 2026-10-19 15:02+0200\n"
-"PO-Revision-Date: 2026-10-19 15:02+0200\n"
+"POT-Creation-Date: 2026-11-28 15:27+0100\n"
+"PO-Revision-Date: 2026-11-28 15:27+0100\n"
 "Last-Translator: Willem Vermin wvermin@gmail.com\n"
 "Language-Team: None\n"
 "Language: ru\n"
@@ -603,7 +603,8 @@ msgstr "Вращение:"
 msgid ""
 "Rotation speed of snow flakes: the higher the faster.\n"
 "Flag: -flakerotation"
-msgstr "Скорость вращения снежинок: чем выше, тем быстрее.\n"
+msgstr ""
+"Скорость вращения снежинок: чем выше, тем быстрее.\n"
 "Flag: -flakerotation"
 
 msgid "Snow"
@@ -1080,8 +1081,12 @@ msgstr ""
 msgid "Position:"
 msgstr "Позиция:"
 
-msgid "X-position:"
-msgstr "X-позиция:"
+msgid ""
+"Vertical position of moon if speed equals 0.\n"
+"Flag: -moony"
+msgstr ""
+"Вертикальное положение луны, если скорость равна 0.\n"
+"Flag: -moony"
 
 msgid "Y-position"
 msgstr "Y-позиция"
@@ -1093,12 +1098,32 @@ msgstr ""
 "Горизонтальное положение луны, если скорость равна 0.\n"
 "Flag: -moonx"
 
+msgid "X-position:"
+msgstr "X-позиция:"
+
 msgid ""
-"Vertical position of moon if speed equals 0.\n"
-"Flag: -moony"
-msgstr ""
-"Вертикальное положение луны, если скорость равна 0.\n"
-"Flag: -moony"
+"Phase of moon.\n"
+"Flag: -moonphase"
+msgstr "Фаза луны.\n"
+"Flag: -moonphase"
+
+msgid "&#127764; &#127763; &#127762;"
+msgstr "&#127764; &#127763; &#127762;"
+
+msgid "&#127769;"
+msgstr "&#127769;"
+
+msgid ""
+"Postion of sun.\n"
+"Flags: -sunposition"
+msgstr "Положение солнца.\n"
+"Flags: -sunposition"
+
+msgid ""
+"Choose north or south hemisphere.\n"
+"Flags: -moonns"
+msgstr "Выберите северное или южное полушарие.\n"
+"Flags: -moonns"
 
 msgid "Celestials"
 msgstr "Небожители"

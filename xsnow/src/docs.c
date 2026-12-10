@@ -256,6 +256,9 @@ void docs_usage(int man)
    manout("-moony <n>"            ,"Vertical position of moon (only if speed = 0) (default: %d).",F(MoonY));
    manout("-moonsize <n>"         ,"Relative size of moon (default: %d).",F(MoonSize));
    manout("-mooncolor <n>"        ,"Color of moon 0: yellow-ish; 1: white-ish (default: %d).",F(MoonColor));
+   manout("-moonphase <n>"        ,"Phase of the moon 0-99 (default: %d).",F(MoonPhase));
+   manout("-sunposition <n>"      ,"Position of the sun in degrees 0-180 (default: %d).",F(SunPosition));
+   manout("-earthns <n>"          ,"Are you on northern (0) or southern (1) hemisphere (default: %d).",F(EarthNS));
    manout("-halo <n>"             ,"1: show halo around moon, 0: do not show halo (default: %d).",F(Halo));
    manout("-halobrightness <n>"   ,"Brightness of halo (default: %d).",F(HaloBright));
    manout("-aurora <n>"           ,"To show (1) or not to show(0) aurora (default: %d).",F(Aurora));

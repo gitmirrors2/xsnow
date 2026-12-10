@@ -78,7 +78,6 @@
 #define time_snow_on_trees        0.50   // time between redrawings of snow on trees
 #define time_star                 0.50   // time between drawing stars
 #define time_switchflakes         0.2    // time between checks if flakes should be switched beteen default and vintage
-#define time_testing              2.10   // time between testing code
 #define time_writeflags           0.20   // time between checks if flags should be written
 #define time_ui_check             0.25   // time between checking values from ui
 #define time_umoon                0.04   // time between update position of moon
@@ -274,6 +273,8 @@ extern struct _global
    double          moonX;
    double          moonY;
    double          moonR;  // radius of moon in pixels
+   double          moonD;  // used in calculation of phase
+   int             moonP;  // 1: sun on the right, 0: sun on the left 
 
    //Region          TreeRegion;
    cairo_region_t *TreeRegion;

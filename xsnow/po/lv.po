@@ -1,14 +1,14 @@
 # # Sometimes the translations contain rubbish, please replace them.
-# # 'abc_1000' \n
-# # 'abc_1001' XsnoW
-# # 'abc_1002' &#8195;
-# # 'abc_1003' %l#x
-# # 'abc_1004' Xscreensaver
-# # 'abc_1005' xscreensaver
-# # 'abc_1006' xsnow
+# # 'abc_1000' XsnoW
+# # 'abc_1001' XSNOW
+# # 'abc_1002' \n
+# # 'abc_1003' &#8195;
+# # 'abc_1004' %l#x
+# # 'abc_1005' xsnow
+# # 'abc_1006' xscreensaver
 # # 'abc_1007' Rick Jansen
 # # 'abc_1008' Xsnow
-# # 'abc_1009' XSNOW
+# # 'abc_1009' Xscreensaver
 # Language for xsnow
 # Copyright (C) 2023 Willem Vermin
 # Willem Vermin <wvermin@gmail.com>, 2023
@@ -18,9 +18,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: xsnow-3.9.1~pre05\n"
-"Report-Msgid-Bugs-To: Willem Vermin wvermin@gmail.com\n"
-"POT-Creation-Date: 2026-10-19 15:02+0200\n"
-"PO-Revision-Date: 2026-10-19 15:02+0200\n"
+"Report-Msgid-Bugs-To: wvermin@gmail.com\n"
+"POT-Creation-Date: 2026-11-28 15:27+0100\n"
+"PO-Revision-Date: 2026-11-28 15:27+0100\n"
 "Last-Translator: Willem Vermin wvermin@gmail.com\n"
 "Language-Team: None\n"
 "Language: lv\n"
@@ -601,7 +601,8 @@ msgstr "Rotācija:"
 msgid ""
 "Rotation speed of snow flakes: the higher the faster.\n"
 "Flag: -flakerotation"
-msgstr "Sniega pārslu rotācijas ātrums: jo lielāks, jo ātrāk.\n"
+msgstr ""
+"Sniega pārslu rotācijas ātrums: jo lielāks, jo ātrāk.\n"
 "Flag: -flakerotation"
 
 msgid "Snow"
@@ -1077,8 +1078,12 @@ msgstr ""
 msgid "Position:"
 msgstr "Pozīcija:"
 
-msgid "X-position:"
-msgstr "X pozīcija:"
+msgid ""
+"Vertical position of moon if speed equals 0.\n"
+"Flag: -moony"
+msgstr ""
+"Mēness vertikālā pozīcija, ja ātrums ir 0. \n"
+"Flag: -moony"
 
 msgid "Y-position"
 msgstr "Y-pozīcija"
@@ -1090,12 +1095,35 @@ msgstr ""
 "Mēness horizontālā pozīcija, ja ātrums ir 0.\n"
 "Flag: -moonx"
 
+msgid "X-position:"
+msgstr "X pozīcija:"
+
 msgid ""
-"Vertical position of moon if speed equals 0.\n"
-"Flag: -moony"
+"Phase of moon.\n"
+"Flag: -moonphase"
 msgstr ""
-"Mēness vertikālā pozīcija, ja ātrums ir 0. \n"
-"Flag: -moony"
+"Mēness fāze.\n"
+"Flag: -moonphase"
+
+msgid "&#127764; &#127763; &#127762;"
+msgstr "&#127764; &#127763; &#127762;"
+
+msgid "&#127769;"
+msgstr "&#127769;"
+
+msgid ""
+"Postion of sun.\n"
+"Flags: -sunposition"
+msgstr ""
+"Saules pozīcija.\n"
+"Flags: -sunposition"
+
+msgid ""
+"Choose north or south hemisphere.\n"
+"Flags: -moonns"
+msgstr ""
+"Izvēlieties ziemeļu vai dienvidu puslodi.\n"
+"Flags: -moonns"
 
 msgid "Celestials"
 msgstr "Debesu dzīvnieki"

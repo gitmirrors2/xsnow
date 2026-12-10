@@ -74,12 +74,6 @@ To create the source ball directly:
 If you changed something, run `./configure` or `make dist` to refresh the tar ball, 
 otherwise `xsnow -selfrep` will create the old version of the source.
 
-## Languages
-
-Since the autoconf suite changes the .po files in po/, I placed the .po files in
-pofiles/. In bootstrap these files are copied over .po files in po/.
-
-
 Have fun!
 
 

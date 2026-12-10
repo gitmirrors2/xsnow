@@ -27,4 +27,5 @@ extern int      moon_draw(cairo_t *cr);
 extern void     moon_init(void);
 extern void     moon_ui(void);
 extern int      moon_erase(int force);
+extern void     init_moon_surface(void);
 

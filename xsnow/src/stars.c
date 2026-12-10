@@ -151,12 +151,24 @@ void stars_draw(cairo_t *cr)
    cairo_save(cr);
    cairo_set_line_width(cr,1);
    cairo_set_antialias(cr,CAIRO_ANTIALIAS_NONE);
+   double mx = global.moonX+global.moonR;
+   double my = global.moonY+global.moonR;
+   double r2 = global.moonR*global.moonR;
    for (int i=0; i<NStars; i++)
    {
-      P("stars_draw i: %d %d %d\n",i,NStars,counter++);
+      P("stars_draw i: %d %d %d\n",i,NStars,global.counter++);
       Skoordinaten *star = &Stars[i];
       int x = star->x;
       int y = star->y;
+      P("starpos: %d %d\n",x,y);
+      P("moonpos: %lf %lf %lf %lf\n",global.moonX, global.moonX+global.moonR,
+	    global.moonY, global.moonY+global.moonR);
+      // do not draw stars if occupied by moon
+      if((x-mx)*(x-mx) + (y-my)*(y-my) < r2)
+      {
+	 P("skipping star %d %d %d\n",x,y,global.counter++);
+	 continue;
+      }
       int color = star->color;
       cairo_set_source_surface (cr, surfaces[color], x, y);
       my_cairo_paint_with_alpha(cr,ALPHA);

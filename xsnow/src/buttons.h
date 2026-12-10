@@ -63,6 +63,7 @@
    BUTTON(togglecode     ,xsnow_settings    ,BlackBackground      ,1  )         \
    BUTTON(togglecode     ,xsnow_settings    ,Outline              ,1  )         \
    BUTTON(togglecode     ,xsnow_celestials  ,MoonColor            ,1  )         \
+   BUTTON(togglecode     ,xsnow_celestials  ,EarthNS              ,1  )         \
 
 
 #define ALL_SCALES \
@@ -96,6 +97,8 @@
    BUTTON(scalecode      ,xsnow_celestials  ,MoonSpeed            ,1  )         \
    BUTTON(scalecode      ,xsnow_celestials  ,MoonX                ,1  )         \
    BUTTON(scalecode      ,xsnow_celestials  ,MoonY                ,1  )         \
+   BUTTON(scalecode      ,xsnow_celestials  ,MoonPhase            ,1  )         \
+   BUTTON(scalecode      ,xsnow_celestials  ,SunPosition          ,1  )         \
    BUTTON(scalecode      ,xsnow_santa       ,SantaSpeedFactor     ,1  )         \
    BUTTON(scalecode      ,xsnow_santa       ,SantaScale           ,1  )         \
    BUTTON(scalecode      ,xsnow_snow        ,BlowOffFactor        ,1  )         \

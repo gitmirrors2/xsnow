@@ -346,6 +346,9 @@ int main_c(int argc, char *argv[])
 
    global.init_ready          = 0;
 
+   global.moonD               = 0;
+   global.moonP               = 1;
+
 
    StopFile = (char*) malloc(sizeof(char)*(strlen(getenv("HOME"))+1+strlen(STOPFILE)+1));
    assert(StopFile);
@@ -464,6 +467,7 @@ int main_c(int argc, char *argv[])
       global.IsWayland = 0;
 
    gtk_init(&argc, &argv);
+
 
    if (global.IsWayland)   // at this moment: cannot take screenshot in wayland
       Flags.Screenshots = 0;
@@ -625,16 +629,17 @@ int main_c(int argc, char *argv[])
    loadmeasure_init();
    fallensnow_init();
 
-   add_to_mainloop(PRIORITY_HIGH,    0.001,                      do_full_trans               );
+   add_to_mainloop(PRIORITY_HIGH,    0.001,                   do_full_trans               );
 
    add_to_mainloop(PRIORITY_DEFAULT, time_displaychanged,     do_displaychanged           );
    add_to_mainloop(PRIORITY_DEFAULT, time_event,              do_event                    );
-   add_to_mainloop(PRIORITY_DEFAULT, time_testing,            do_testing                  );
    add_to_mainloop(PRIORITY_DEFAULT, time_writeflags,         do_write_flags              );
    add_to_mainloop(PRIORITY_DEFAULT, time_display_dimensions, do_display_dimensions       );
    add_to_mainloop(PRIORITY_HIGH,    time_ui_check,           do_ui_check                 );
    add_to_mainloop(PRIORITY_DEFAULT, time_show_range_etc,     do_show_range_etc           );
    add_to_mainloop(PRIORITY_DEFAULT, time_check_stop,         do_check_stop               );
+
+   add_to_mainloop(PRIORITY_DEFAULT, 2.0,                     do_testing                  );
 
    if (Flags.StopAfter > 0)
       add_to_mainloop(PRIORITY_DEFAULT, Flags.StopAfter, do_stopafter);
@@ -1378,24 +1383,18 @@ int do_show_desktop_type(void *d)
 }
 
 
-int do_testing(void *d)
+int do_testing(void *dummy)
 {
-   (void)d;
+   (void)dummy;
    if (global.Done)
       return FALSE;
-
-   P("SnowWinX: %d SnowWinY: %d SnowWinWidth: %d SnowWinHeight: %d\n",global.SnowWinX,global.SnowWinY,global.SnowWinWidth, global.SnowWinHeight);
-   //int w,h;
-   //gtk_window_get_size(GTK_WINDOW(TransA),&w,&h); P("w: %d, h:%d\n",w,h);
-   P("SnowClipWidth: %d, SnowClipHeight: %d\n", global.SnowClipWidth, global.SnowClipHeight);
-
-   //PrintAbsoluteCoordinates();
    return TRUE;
 }
 
 void SigHandler(int signum)
 {
    signal_caught = signum;
+   P("SIGHANDLER %d\n",signum);
    if (signum == SIGUSR1)
    {
       // Forbidden: printf in sighandler
@@ -1571,7 +1570,7 @@ int do_display_dimensions(void *d)
    static int counter = 0;
 
    if(counter == 1)
-   // fade global.Transparency from 100 to Flags.Transparency:
+      // fade global.Transparency from 100 to Flags.Transparency:
       adapt_transparency();
 
    if (!SnowWinChanged)
@@ -1648,16 +1647,18 @@ void HandleCpuFactor()
 
 void restart_do_draw_all()
 {
+   // Here the drawing loop is started.
+   // This function is called at the start of xsnow, so the name can be somwwhat misleading.
+   // It is also called after changing the cpu factor, in that case the name is correct.
 
-
-   if (global.Trans)
+   if (global.Trans) // we have a transparent window
    {
       if (draw_all_id)
 	 g_source_remove(draw_all_id);
       draw_all_id = add_to_mainloop1(PRIORITY_HIGH, time_draw_all, do_draw_all, TransA);
       P("started do_draw_all %d %p %f\n",draw_all_id, (void *)TransA, time_draw_all);
    }
-   else
+   else  // we do not have a transparent window
    {
       if (drawit_id)
 	 g_source_remove(drawit_id);

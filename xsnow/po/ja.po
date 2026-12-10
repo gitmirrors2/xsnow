@@ -1,14 +1,14 @@
 # # Sometimes the translations contain rubbish, please replace them.
-# # 'abc_1000' XSNOW
-# # 'abc_1001' &#8195;
-# # 'abc_1002' Xscreensaver
+# # 'abc_1000' &#8195;
+# # 'abc_1001' Xsnow
+# # 'abc_1002' Rick Jansen
 # # 'abc_1003' XsnoW
 # # 'abc_1004' xsnow
-# # 'abc_1005' %l#x
-# # 'abc_1006' xscreensaver
-# # 'abc_1007' Xsnow
+# # 'abc_1005' xscreensaver
+# # 'abc_1006' Xscreensaver
+# # 'abc_1007' %l#x
 # # 'abc_1008' \n
-# # 'abc_1009' Rick Jansen
+# # 'abc_1009' XSNOW
 # Language for xsnow
 # Copyright (C) 2023 Willem Vermin
 # Willem Vermin <wvermin@gmail.com>, 2023
@@ -18,9 +18,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: xsnow 3.9.2~pre02\n"
-"Report-Msgid-Bugs-To: Willem Vermin wvermin@gmail.com\n"
-"POT-Creation-Date: 2026-10-19 15:02+0200\n"
-"PO-Revision-Date: 2026-10-19 15:02+0200\n"
+"Report-Msgid-Bugs-To: wvermin@gmail.com\n"
+"POT-Creation-Date: 2026-11-28 15:27+0100\n"
+"PO-Revision-Date: 2026-11-28 15:27+0100\n"
 "Last-Translator: Willem Vermin wvermin@gmail.com\n"
 "Language-Team: None\n"
 "Language: ja\n"
@@ -599,7 +599,8 @@ msgstr "回転："
 msgid ""
 "Rotation speed of snow flakes: the higher the faster.\n"
 "Flag: -flakerotation"
-msgstr "雪の結晶の回転速度: 高いほど速くなります。\n"
+msgstr ""
+"雪の結晶の回転速度: 高いほど速くなります。\n"
 "Flag: -flakerotation"
 
 msgid "Snow"
@@ -1072,8 +1073,12 @@ msgstr ""
 msgid "Position:"
 msgstr "位置："
 
-msgid "X-position:"
-msgstr "X 位置:"
+msgid ""
+"Vertical position of moon if speed equals 0.\n"
+"Flag: -moony"
+msgstr ""
+"速度が 0 に等しい場合の月の垂直位置。\n"
+"Flag: -moony"
 
 msgid "Y-position"
 msgstr "Y 位置"
@@ -1085,12 +1090,35 @@ msgstr ""
 "速度が 0 に等しい場合の月の水平位置。\n"
 "Flag: -moonx"
 
+msgid "X-position:"
+msgstr "X 位置:"
+
 msgid ""
-"Vertical position of moon if speed equals 0.\n"
-"Flag: -moony"
+"Phase of moon.\n"
+"Flag: -moonphase"
 msgstr ""
-"速度が 0 に等しい場合の月の垂直位置。\n"
-"Flag: -moony"
+"月の満ち欠け。\n"
+"Flag: -moonphase"
+
+msgid "&#127764; &#127763; &#127762;"
+msgstr "&#127764; &#127763; &#127762;"
+
+msgid "&#127769;"
+msgstr "&#127769;"
+
+msgid ""
+"Postion of sun.\n"
+"Flags: -sunposition"
+msgstr ""
+"太陽の位置。\n"
+"Flags: -sunposition"
+
+msgid ""
+"Choose north or south hemisphere.\n"
+"Flags: -moonns"
+msgstr ""
+"北半球または南半球を選択してください。\n"
+"Flags: -moonns"
 
 msgid "Celestials"
 msgstr "天体"

@@ -245,6 +245,11 @@ Or, you could force an X11 session, for example by tweaking /etc/gdm3/daemon.con
     <property name="step-increment">1</property>
     <property name="page-increment">10</property>
   </object>
+  <object class="GtkAdjustment" id="moonphaseadjustment">
+    <property name="upper">99</property>
+    <property name="step-increment">1</property>
+    <property name="page-increment">10</property>
+  </object>
   <object class="GtkAdjustment" id="moonsizeadjustment">
     <property name="lower">20</property>
     <property name="upper">500</property>
@@ -375,6 +380,11 @@ Or, you could force an X11 session, for example by tweaking /etc/gdm3/daemon.con
   </object>
   <object class="GtkAdjustment" id="staradjustment">
     <property name="upper">100</property>
+    <property name="step-increment">1</property>
+    <property name="page-increment">10</property>
+  </object>
+  <object class="GtkAdjustment" id="sunpositionadjustment">
+    <property name="upper">180</property>
     <property name="step-increment">1</property>
     <property name="page-increment">10</property>
   </object>
@@ -3597,7 +3607,7 @@ Flag: -nomenu</property>
               </packing>
             </child>
             <child>
-              <!-- n-columns=7 n-rows=10 -->
+              <!-- n-columns=7 n-rows=11 -->
               <object class="GtkGrid">
                 <property name="visible">True</property>
                 <property name="can-focus">False</property>
@@ -3799,7 +3809,7 @@ Flag: -stars</property>
                   </object>
                   <packing>
                     <property name="left-attach">3</property>
-                    <property name="top-attach">9</property>
+                    <property name="top-attach">10</property>
                   </packing>
                 </child>
                 <child>
@@ -3811,7 +3821,7 @@ Flag: -stars</property>
                   </object>
                   <packing>
                     <property name="left-attach">5</property>
-                    <property name="top-attach">9</property>
+                    <property name="top-attach">10</property>
                   </packing>
                 </child>
                 <child>
@@ -3932,7 +3942,7 @@ Flag: -moonsize</property>
                   </object>
                   <packing>
                     <property name="left-attach">0</property>
-                    <property name="top-attach">4</property>
+                    <property name="top-attach">5</property>
                   </packing>
                 </child>
                 <child>
@@ -3950,7 +3960,7 @@ Flags: -halo 1, -halo 0</property>
                   </object>
                   <packing>
                     <property name="left-attach">1</property>
-                    <property name="top-attach">4</property>
+                    <property name="top-attach">5</property>
                   </packing>
                 </child>
                 <child>
@@ -3965,7 +3975,7 @@ Flags: -halo 1, -halo 0</property>
                   </object>
                   <packing>
                     <property name="left-attach">2</property>
-                    <property name="top-attach">4</property>
+                    <property name="top-attach">5</property>
                   </packing>
                 </child>
                 <child>
@@ -3984,7 +3994,7 @@ Flag: -halobrightness</property>
                   </object>
                   <packing>
                     <property name="left-attach">3</property>
-                    <property name="top-attach">4</property>
+                    <property name="top-attach">5</property>
                   </packing>
                 </child>
                 <child>
@@ -4002,7 +4012,7 @@ Flag: -halobrightness</property>
                   </object>
                   <packing>
                     <property name="left-attach">0</property>
-                    <property name="top-attach">5</property>
+                    <property name="top-attach">6</property>
                   </packing>
                 </child>
                 <child>
@@ -4020,7 +4030,7 @@ Flags: -meteors, -nometeors</property>
                   </object>
                   <packing>
                     <property name="left-attach">1</property>
-                    <property name="top-attach">5</property>
+                    <property name="top-attach">6</property>
                   </packing>
                 </child>
                 <child>
@@ -4038,7 +4048,7 @@ Flags: -meteors, -nometeors</property>
                   </object>
                   <packing>
                     <property name="left-attach">0</property>
-                    <property name="top-attach">6</property>
+                    <property name="top-attach">7</property>
                   </packing>
                 </child>
                 <child>
@@ -4057,7 +4067,7 @@ Flags: -aurora 1, -aurora 0</property>
                   </object>
                   <packing>
                     <property name="left-attach">1</property>
-                    <property name="top-attach">6</property>
+                    <property name="top-attach">7</property>
                   </packing>
                 </child>
                 <child>
@@ -4072,7 +4082,7 @@ Flags: -aurora 1, -aurora 0</property>
                   </object>
                   <packing>
                     <property name="left-attach">2</property>
-                    <property name="top-attach">6</property>
+                    <property name="top-attach">7</property>
                   </packing>
                 </child>
                 <child>
@@ -4094,7 +4104,7 @@ Flag: -aurorawidth</property>
                   </object>
                   <packing>
                     <property name="left-attach">3</property>
-                    <property name="top-attach">6</property>
+                    <property name="top-attach">7</property>
                   </packing>
                 </child>
                 <child>
@@ -4109,7 +4119,7 @@ Flag: -aurorawidth</property>
                   </object>
                   <packing>
                     <property name="left-attach">4</property>
-                    <property name="top-attach">6</property>
+                    <property name="top-attach">7</property>
                   </packing>
                 </child>
                 <child>
@@ -4131,7 +4141,7 @@ Flag: -auroraheight</property>
                   </object>
                   <packing>
                     <property name="left-attach">5</property>
-                    <property name="top-attach">6</property>
+                    <property name="top-attach">7</property>
                   </packing>
                 </child>
                 <child>
@@ -4146,7 +4156,7 @@ Flag: -auroraheight</property>
                   </object>
                   <packing>
                     <property name="left-attach">2</property>
-                    <property name="top-attach">7</property>
+                    <property name="top-attach">8</property>
                   </packing>
                 </child>
                 <child>
@@ -4165,7 +4175,7 @@ Flag: -auroraspeed</property>
                   </object>
                   <packing>
                     <property name="left-attach">3</property>
-                    <property name="top-attach">7</property>
+                    <property name="top-attach">8</property>
                   </packing>
                 </child>
                 <child>
@@ -4180,7 +4190,7 @@ Flag: -auroraspeed</property>
                   </object>
                   <packing>
                     <property name="left-attach">4</property>
-                    <property name="top-attach">7</property>
+                    <property name="top-attach">8</property>
                   </packing>
                 </child>
                 <child>
@@ -4199,7 +4209,7 @@ Flags: -aurorabrightness</property>
                   </object>
                   <packing>
                     <property name="left-attach">5</property>
-                    <property name="top-attach">7</property>
+                    <property name="top-attach">8</property>
                   </packing>
                 </child>
                 <child>
@@ -4214,7 +4224,7 @@ Flags: -aurorabrightness</property>
                   </object>
                   <packing>
                     <property name="left-attach">2</property>
-                    <property name="top-attach">5</property>
+                    <property name="top-attach">6</property>
                   </packing>
                 </child>
                 <child>
@@ -4233,7 +4243,7 @@ Flags: -meteorfrequency</property>
                   </object>
                   <packing>
                     <property name="left-attach">3</property>
-                    <property name="top-attach">5</property>
+                    <property name="top-attach">6</property>
                   </packing>
                 </child>
                 <child>
@@ -4248,7 +4258,7 @@ Flags: -meteorfrequency</property>
                   </object>
                   <packing>
                     <property name="left-attach">2</property>
-                    <property name="top-attach">8</property>
+                    <property name="top-attach">9</property>
                   </packing>
                 </child>
                 <child>
@@ -4267,7 +4277,7 @@ Flag: -aurorabase</property>
                   </object>
                   <packing>
                     <property name="left-attach">3</property>
-                    <property name="top-attach">8</property>
+                    <property name="top-attach">9</property>
                   </packing>
                 </child>
                 <child>
@@ -4326,7 +4336,7 @@ Flag: -starsize</property>
                   </object>
                   <packing>
                     <property name="left-attach">4</property>
-                    <property name="top-attach">8</property>
+                    <property name="top-attach">9</property>
                   </packing>
                 </child>
                 <child>
@@ -4345,7 +4355,7 @@ Flags: -aurorax</property>
                   </object>
                   <packing>
                     <property name="left-attach">5</property>
-                    <property name="top-attach">8</property>
+                    <property name="top-attach">9</property>
                   </packing>
                 </child>
                 <child>
@@ -4356,21 +4366,25 @@ Flags: -aurorax</property>
                   </object>
                   <packing>
                     <property name="left-attach">1</property>
-                    <property name="top-attach">8</property>
+                    <property name="top-attach">9</property>
                   </packing>
                 </child>
                 <child>
-                  <object class="GtkLabel" id="Label-MoonX">
-                    <property name="width-request">80</property>
+                  <object class="GtkScale" id="id-MoonY">
                     <property name="visible">True</property>
-                    <property name="can-focus">False</property>
+                    <property name="can-focus">True</property>
+                    <property name="tooltip-text" translatable="yes">Vertical position of moon if speed equals 0.
+Flag: -moony</property>
                     <property name="double-buffered">False</property>
                     <property name="valign">center</property>
-                    <property name="label" translatable="yes">X-position:</property>
-                    <property name="xalign">0.89999997615814209</property>
+                    <property name="adjustment">moonyadjustment</property>
+                    <property name="round-digits">0</property>
+                    <property name="digits">0</property>
+                    <property name="has-origin">False</property>
+                    <property name="value-pos">left</property>
                   </object>
                   <packing>
-                    <property name="left-attach">2</property>
+                    <property name="left-attach">5</property>
                     <property name="top-attach">3</property>
                   </packing>
                 </child>
@@ -4408,14 +4422,76 @@ Flag: -moonx</property>
                   </packing>
                 </child>
                 <child>
-                  <object class="GtkScale" id="id-MoonY">
+                  <object class="GtkLabel" id="Label-MoonX">
+                    <property name="width-request">80</property>
                     <property name="visible">True</property>
-                    <property name="can-focus">True</property>
-                    <property name="tooltip-text" translatable="yes">Vertical position of moon if speed equals 0.
-Flag: -moony</property>
+                    <property name="can-focus">False</property>
                     <property name="double-buffered">False</property>
                     <property name="valign">center</property>
-                    <property name="adjustment">moonyadjustment</property>
+                    <property name="label" translatable="yes">X-position:</property>
+                    <property name="xalign">0.89999997615814209</property>
+                  </object>
+                  <packing>
+                    <property name="left-attach">2</property>
+                    <property name="top-attach">3</property>
+                  </packing>
+                </child>
+                <child>
+                  <object class="GtkScale" id="id-MoonPhase">
+                    <property name="visible">True</property>
+                    <property name="can-focus">True</property>
+                    <property name="tooltip-text" translatable="yes">Phase of moon.
+Flag: -moonphase</property>
+                    <property name="double-buffered">False</property>
+                    <property name="valign">center</property>
+                    <property name="adjustment">moonphaseadjustment</property>
+                    <property name="round-digits">0</property>
+                    <property name="digits">0</property>
+                    <property name="has-origin">False</property>
+                    <property name="value-pos">left</property>
+                  </object>
+                  <packing>
+                    <property name="left-attach">3</property>
+                    <property name="top-attach">4</property>
+                  </packing>
+                </child>
+                <child>
+                  <object class="GtkLabel">
+                    <property name="width-request">80</property>
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="double-buffered">False</property>
+                    <property name="valign">center</property>
+                    <property name="label">&amp;#127764; &amp;#127763; &amp;#127762;</property>
+                    <property name="use-markup">True</property>
+                    <property name="xalign">0.89999997615814209</property>
+                  </object>
+                  <packing>
+                    <property name="left-attach">2</property>
+                    <property name="top-attach">4</property>
+                  </packing>
+                </child>
+                <child>
+                  <object class="GtkLabel">
+                    <property name="visible">True</property>
+                    <property name="can-focus">False</property>
+                    <property name="label">&amp;#127769;</property>
+                    <property name="use-markup">True</property>
+                  </object>
+                  <packing>
+                    <property name="left-attach">4</property>
+                    <property name="top-attach">4</property>
+                  </packing>
+                </child>
+                <child>
+                  <object class="GtkScale" id="id-SunPosition">
+                    <property name="visible">True</property>
+                    <property name="can-focus">True</property>
+                    <property name="tooltip-text" translatable="yes">Postion of sun.
+Flags: -sunposition</property>
+                    <property name="double-buffered">False</property>
+                    <property name="valign">center</property>
+                    <property name="adjustment">sunpositionadjustment</property>
                     <property name="round-digits">0</property>
                     <property name="digits">0</property>
                     <property name="has-origin">False</property>
@@ -4423,8 +4499,30 @@ Flag: -moony</property>
                   </object>
                   <packing>
                     <property name="left-attach">5</property>
-                    <property name="top-attach">3</property>
+                    <property name="top-attach">4</property>
                   </packing>
+                </child>
+                <child>
+                  <object class="GtkToggleButton" id="id-EarthNS">
+                    <property name="label">gtk-go-down</property>
+                    <property name="visible">True</property>
+                    <property name="can-focus">True</property>
+                    <property name="receives-default">True</property>
+                    <property name="tooltip-text" translatable="yes">Choose north or south hemisphere.
+Flags: -moonns</property>
+                    <property name="double-buffered">False</property>
+                    <property name="use-stock">True</property>
+                  </object>
+                  <packing>
+                    <property name="left-attach">6</property>
+                    <property name="top-attach">4</property>
+                  </packing>
+                </child>
+                <child>
+                  <placeholder/>
+                </child>
+                <child>
+                  <placeholder/>
                 </child>
                 <child>
                   <placeholder/>

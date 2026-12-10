@@ -1,13 +1,13 @@
 # # Sometimes the translations contain rubbish, please replace them.
-# # 'abc_1000' XSNOW
-# # 'abc_1001' XsnoW
-# # 'abc_1002' xsnow
-# # 'abc_1003' %l#x
-# # 'abc_1004' xscreensaver
-# # 'abc_1005' Xscreensaver
-# # 'abc_1006' &#8195;
-# # 'abc_1007' Rick Jansen
-# # 'abc_1008' Xsnow
+# # 'abc_1000' xscreensaver
+# # 'abc_1001' Xsnow
+# # 'abc_1002' %l#x
+# # 'abc_1003' XSNOW
+# # 'abc_1004' XsnoW
+# # 'abc_1005' &#8195;
+# # 'abc_1006' Rick Jansen
+# # 'abc_1007' xsnow
+# # 'abc_1008' Xscreensaver
 # # 'abc_1009' \n
 # Language for xsnow
 # Copyright (C) 2023 Willem Vermin
@@ -18,9 +18,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: xsnow-3.9.1~pre05\n"
-"Report-Msgid-Bugs-To: Willem Vermin wvermin@gmail.com\n"
-"POT-Creation-Date: 2026-10-19 15:02+0200\n"
-"PO-Revision-Date: 2026-10-19 15:02+0200\n"
+"Report-Msgid-Bugs-To: wvermin@gmail.com\n"
+"POT-Creation-Date: 2026-11-28 15:27+0100\n"
+"PO-Revision-Date: 2026-11-28 15:27+0100\n"
 "Last-Translator: Willem Vermin wvermin@gmail.com\n"
 "Language-Team: None\n"
 "Language: nl\n"
@@ -606,8 +606,8 @@ msgstr "Rotatie:"
 msgid ""
 "Rotation speed of snow flakes: the higher the faster.\n"
 "Flag: -flakerotation"
-msgstr "Rotatiesnelheid van sneeuwvlokken: hoe hoger hoe "
-"sneller.\n"
+msgstr ""
+"Rotatiesnelheid van sneeuwvlokken: hoe hoger hoe sneller.\n"
 "Flag: -flakerotation"
 
 msgid "Snow"
@@ -1085,8 +1085,12 @@ msgstr ""
 msgid "Position:"
 msgstr "Positie:"
 
-msgid "X-position:"
-msgstr "X-positie:"
+msgid ""
+"Vertical position of moon if speed equals 0.\n"
+"Flag: -moony"
+msgstr ""
+"Verticale positie van de maan als de snelheid gelijk is aan 0.\n"
+"Flag: -moony"
 
 msgid "Y-position"
 msgstr "Y-positie"
@@ -1098,12 +1102,35 @@ msgstr ""
 "Horizontale positie van de maan als de snelheid gelijk is aan 0.\n"
 "Flag: -moonx"
 
+msgid "X-position:"
+msgstr "X-positie:"
+
 msgid ""
-"Vertical position of moon if speed equals 0.\n"
-"Flag: -moony"
+"Phase of moon.\n"
+"Flag: -moonphase"
 msgstr ""
-"Verticale positie van de maan als de snelheid gelijk is aan 0.\n"
-"Flag: -moony"
+"Fase van de maan.\n"
+"Flag: -moonphase"
+
+msgid "&#127764; &#127763; &#127762;"
+msgstr "&#127764; &#127763; &#127762;"
+
+msgid "&#127769;"
+msgstr "&#127769;"
+
+msgid ""
+"Postion of sun.\n"
+"Flags: -sunposition"
+msgstr ""
+"Positie zon.\n"
+"Flags: -sunposition"
+
+msgid ""
+"Choose north or south hemisphere.\n"
+"Flags: -moonns"
+msgstr ""
+"Kies noord- of zuidelijk halfrond.\n"
+"Flags: -moonns"
 
 msgid "Celestials"
 msgstr "Hemel"

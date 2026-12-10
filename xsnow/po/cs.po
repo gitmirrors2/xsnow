@@ -1,14 +1,14 @@
 # # Sometimes the translations contain rubbish, please replace them.
-# # 'abc_1000' Rick Jansen
-# # 'abc_1001' \n
-# # 'abc_1002' Xscreensaver
-# # 'abc_1003' xscreensaver
-# # 'abc_1004' Xsnow
-# # 'abc_1005' XSNOW
-# # 'abc_1006' xsnow
-# # 'abc_1007' %l#x
-# # 'abc_1008' XsnoW
-# # 'abc_1009' &#8195;
+# # 'abc_1000' Xscreensaver
+# # 'abc_1001' Xsnow
+# # 'abc_1002' &#8195;
+# # 'abc_1003' XsnoW
+# # 'abc_1004' XSNOW
+# # 'abc_1005' \n
+# # 'abc_1006' Rick Jansen
+# # 'abc_1007' xscreensaver
+# # 'abc_1008' xsnow
+# # 'abc_1009' %l#x
 # Language for xsnow
 # Copyright (C) 2023 Willem Vermin
 # Willem Vermin <wvermin@gmail.com>, 2023
@@ -18,9 +18,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: xsnow-3.9.1~pre05\n"
-"Report-Msgid-Bugs-To: Willem Vermin wvermin@gmail.com\n"
-"POT-Creation-Date: 2026-10-19 15:02+0200\n"
-"PO-Revision-Date: 2026-10-19 15:02+0200\n"
+"Report-Msgid-Bugs-To: wvermin@gmail.com\n"
+"POT-Creation-Date: 2026-11-28 15:27+0100\n"
+"PO-Revision-Date: 2026-11-28 15:27+0100\n"
 "Last-Translator: Willem Vermin wvermin@gmail.com\n"
 "Language-Team: None\n"
 "Language: cs\n"
@@ -600,8 +600,8 @@ msgstr "Otáčení:"
 msgid ""
 "Rotation speed of snow flakes: the higher the faster.\n"
 "Flag: -flakerotation"
-msgstr "Rychlost rotace sněhových vloček: čím vyšší, tím "
-"rychlejší.\n"
+msgstr ""
+"Rychlost rotace sněhových vloček: čím vyšší, tím rychlejší.\n"
 "Flag: -flakerotation"
 
 msgid "Snow"
@@ -1077,8 +1077,12 @@ msgstr ""
 msgid "Position:"
 msgstr "Pozice:"
 
-msgid "X-position:"
-msgstr "X-pozice:"
+msgid ""
+"Vertical position of moon if speed equals 0.\n"
+"Flag: -moony"
+msgstr ""
+"Vertikální poloha měsíce, pokud se rychlost rovná 0. \n"
+"Flag: -moony"
 
 msgid "Y-position"
 msgstr "Y-pozice"
@@ -1090,57 +1094,68 @@ msgstr ""
 "Horizontální poloha měsíce, pokud se rychlost rovná 0.\n"
 "Flag: -moonx"
 
+msgid "X-position:"
+msgstr "X-pozice:"
+
 msgid ""
-"Vertical position of moon if speed equals 0.\n"
-"Flag: -moony"
+"Phase of moon.\n"
+"Flag: -moonphase"
 msgstr ""
-"Vertikální poloha měsíce, pokud se rychlost rovná 0. \n"
-"Flag: -moony"
+
+msgid "&#127764; &#127763; &#127762;"
+msgstr ""
+
+msgid "&#127769;"
+msgstr ""
+
+msgid ""
+"Postion of sun.\n"
+"Flags: -sunposition"
+msgstr ""
+
+msgid ""
+"Choose north or south hemisphere.\n"
+"Flags: -moonns"
+msgstr ""
 
 msgid "Celestials"
-msgstr "Nebeští"
+msgstr ""
 
 msgid "Birds settings"
-msgstr "Nastavení ptáků"
+msgstr ""
 
 msgid "Show birds"
-msgstr "Ukaž ptáky"
+msgstr ""
 
 msgid ""
 "If set: show birds.\n"
 "Flags: -showbirds 1, -showbirds 0"
 msgstr ""
-"Je-li nastaveno: zobrazit ptáky.\n"
-"Flags: -showbirds 1, -showbirds 0"
 
 msgid "Birds only"
-msgstr "Pouze ptáci"
+msgstr ""
 
 msgid ""
 "If set: show no Santa, snow or scenery.\n"
 "Flags: -birdsonly 0, -birdsony 1"
 msgstr ""
-"Pokud je nastaveno: nezobrazovat Santu, sníh ani scenérii.\n"
-"Flags: -birdsonly 0, -birdsony 1"
 
 msgid "Preferred distance:"
-msgstr "Preferovaná vzdálenost:"
+msgstr ""
 
 msgid ""
 "Preferred distance from other birds.\n"
 "Flag: -prefdistance"
 msgstr ""
-"Preferovaná vzdálenost od ostatních ptáků. \n"
-"Flag: -prefdistance"
 
 msgid "Restart"
-msgstr "Restartujte"
+msgstr ""
 
 msgid "Restart birds."
-msgstr "Restartujte ptáky."
+msgstr ""
 
 msgid "Viewing distance:"
-msgstr "Pozorovací vzdálenost:"
+msgstr ""
 
 msgid ""
 "Viewing distance.\n"
@@ -1150,152 +1165,119 @@ msgid ""
 "noticeable when the birds are following Santa.\n"
 "Flag: -viewingdistance"
 msgstr ""
-"Pozorovací vzdálenost.\n"
-"POZNÁMKA: Santa nezná vzdálenost pohledu, takže když ptáci sledují Santu, "
-"relativní pozice Santy a ptáků budou dočasně nesynchronizované, když změníte "
-"vzdálenost pohledu. To je patrné pouze tehdy, když ptáci následují Santu.\n"
-"Flag: -viewingdistance"
 
 msgid "Focus to attraction point:"
-msgstr "Zaměření na přitažlivý bod:"
+msgstr ""
 
 msgid ""
 "Tendency to concentrate on the attraction point.\n"
 "Flag: -focuscentre"
 msgstr ""
-"Tendence soustředit se na přitažlivý bod.\n"
-"Flag: -focuscentre"
 
 msgid ""
 "Desired number of birds. If zero, no birds are shown.\n"
 "Flag: -nbirds"
 msgstr ""
-"Požadovaný počet ptáků. Pokud je nula, nezobrazí se žádní ptáci.\n"
-"Flag: -nbirds"
 
 msgid "# Birds:"
-msgstr "# ptáci:"
+msgstr ""
 
 msgid ""
 "Number of nearest neighbours the birds should look at.\n"
 "Flag: -neighbours"
 msgstr ""
-"Počet nejbližších sousedů, na které by se ptáci měli podívat.\n"
-"Flag: -neighbours"
 
 msgid "Neighbours:"
-msgstr "sousedé:"
+msgstr ""
 
 msgid ""
 "Give the birds a fancy color.\n"
 "Flag: -birdscolor"
 msgstr ""
-"Dejte ptákům luxusní barvu. \n"
-"Flag: -birdscolor"
 
 msgid "Bird color"
-msgstr "Ptačí barva"
+msgstr ""
 
 msgid "Anarchy:"
-msgstr "Anarchie:"
+msgstr ""
 
 msgid ""
 "Anarchy level: the higher, the more anarchy.\n"
 "Flag: -anarchy"
 msgstr ""
-"Úroveň anarchie: čím vyšší, tím větší anarchie.\n"
-"Flag: -anarchy"
 
 msgid "Distance weight:"
-msgstr "Hmotnost na vzdálenost:"
+msgstr ""
 
 msgid ""
 "Tendency to keep desired distance to neighbours.\n"
 "Flag: -disweight"
 msgstr ""
-"Tendence udržovat požadovanou vzdálenost od sousedů.\n"
-"Flag: -disweight"
 
 msgid "Adjust speed to neighbours:"
-msgstr "Přizpůsobte rychlost sousedům:"
+msgstr ""
 
 msgid ""
 "Tendency to adjust speed to neighbours.\n"
 "Flag: -followneighbours"
 msgstr ""
-"Tendence přizpůsobovat rychlost sousedům.\n"
-"Flag: -followneighbours"
 
 msgid ""
 "Speed of birds in arbitrary units.\n"
 "Flag: -birdsspeed"
 msgstr ""
-"Rychlost ptáků v libovolných jednotkách. \n"
-"Flag: -birdsspeed"
 
 msgid "Drawing scale:"
-msgstr "Měřítko výkresu:"
+msgstr ""
 
 msgid ""
 "Influence the size of the birds.\n"
 "Flag: -birdsscale\n"
 msgstr ""
-"Ovlivněte velikost ptáků. \n"
-"Flag: -birdsscale\n"
 
 msgid ""
 "Show \n"
 "attr point"
 msgstr ""
-"Zobrazit \n"
-" bod attr"
 
 msgid ""
 "Show the point where the birds want to go.\n"
 "Flags: -showattr 0, -showattr 1"
 msgstr ""
-"Ukažte bod, kam chtějí ptáci jít. \n"
-"Flags: -showattr 0, -showattr 1"
 
 msgid ""
 "Follow \n"
 "Santa"
 msgstr ""
-"Sledujte \n"
-" Santa"
 
 msgid ""
 "Birds are attracted by an attraction point. Here you can choose to follow "
 "Santa.\n"
 "Flags: -followsanta 0, -followsanta 1"
 msgstr ""
-"Ptáky přitahuje atrakce. Zde si můžete vybrat, zda budete Santa sledovat.\n"
-"Flags: -followsanta 0, -followsanta 1"
 
 msgid ""
 "Percentage of screen to be used for the attraction point.\n"
 "Flag: -attrspace"
 msgstr ""
-"Procento obrazovky, které se má použít pro bod přitažlivosti.\n"
-"Flag: -attrspace"
 
 msgid "Attraction point range"
-msgstr "Rozsah přitažlivých bodů"
+msgstr ""
 
 msgid "Actual mean distance from neighbours."
-msgstr "Skutečná střední vzdálenost od sousedů."
+msgstr ""
 
 msgid "Distance used to get the desired number of neighbours."
-msgstr "Vzdálenost použitá k získání požadovaného počtu sousedů."
+msgstr ""
 
 msgid "Birds"
-msgstr "Ptactvo"
+msgstr ""
 
 msgid "version"
-msgstr "verze"
+msgstr ""
 
 msgid "Transparency "
-msgstr "Průhlednost "
+msgstr ""
 
 msgid ""
 "Transparency of painted items:\n"
@@ -1303,25 +1285,18 @@ msgid ""
 "100: fully transparent, you will see nothing!\n"
 "Flag: -transparency"
 msgstr ""
-"Průhlednost malovaných předmětů:\n"
-"0: žádná průhlednost.\n"
-"100: plně průhledná, nic neuvidíte!\n"
-"Flag: -transparency"
 
 msgid "Lift snow on bottom"
-msgstr "Zvedněte sníh na dno"
+msgstr ""
 
 msgid ""
 "Use this if snow falls below the bottom of your screen, or  fallen snow "
 "hides something that should not be hidden.\n"
 "Flag: -offsets"
 msgstr ""
-"Toto použijte, pokud sníh padá pod spodní část obrazovky nebo padlý sníh "
-"skrývá něco, co by nemělo být skryto.\n"
-"Flag: -offsets"
 
 msgid "Lift snow on windows"
-msgstr "Zvedněte sníh na okna"
+msgstr ""
 
 msgid ""
 "Use this if no snow collects on your windows, or if snow  collects separated "
@@ -1330,35 +1305,25 @@ msgid ""
 "value of 25 .. 28).\n"
 "Flag: -offsety"
 msgstr ""
-"Tuto možnost použijte, pokud se na vašich oknech nehromadí sníh nebo pokud "
-"se sníh shromažďuje odděleně od oken. \n"
-"Někteří základní správci oken potřebují toto nastavení (např. TWM potřebuje "
-"obecně hodnotu 25 .. 28).\n"
-"Flag: -offsety"
 
 msgid "Cpu factor"
-msgstr "Faktor CPU"
+msgstr ""
 
 msgid ""
 "The higher, the smoother xsnow will run, but will also use  more cpu power.\n"
 "Flag: -cpuload"
 msgstr ""
-"Čím vyšší, tím plynulejší xsnow poběží, ale bude také spotřebovávat více "
-"výkonu procesoru.\n"
-"Flag: -cpuload"
 
 msgid "Scale"
-msgstr "Měřítko"
+msgstr ""
 
 msgid ""
 "Overall drawing scale.\n"
 "Flag: -scale"
 msgstr ""
-"Celkové měřítko výkresu.\n"
-"Flag: -scale"
 
 msgid "Ignore top windows"
-msgstr "Ignorujte horní okna"
+msgstr ""
 
 msgid ""
 "Windows closer to the top  than the number in this widget will not collect "
@@ -1370,17 +1335,9 @@ msgid ""
 "Flag: -ignoretop\n"
 "\n"
 msgstr ""
-"Okna, která jsou blíže k horní části, než je číslo v tomto widgetu, nebudou "
-"sbírat sníh.\n"
-"\n"
-"V některých případech jsou v horní části obrazovky neviditelná okna, se "
-"kterými xsnow zachází jako s normálními okny: sníh se na nich sbírá. Zadáním "
-"vhodného čísla zde lze tomuto nežádoucímu chování předejít.\n"
-"Flag: -ignoretop\n"
-"\n"
 
 msgid "Ignore bottom windows"
-msgstr "Ignorujte spodní okna"
+msgstr ""
 
 msgid ""
 "Windows closer to the  bottom than the number in this widget will not "
@@ -1392,19 +1349,11 @@ msgid ""
 "avoided.\n"
 "Flag: -ignorebottom"
 msgstr ""
-"Okna blíže ke dnu, než je číslo v tomto widgetu, nebudou sbírat sníh.\n"
-"\n"
-"V některých případech jsou v dolní části obrazovky neviditelná okna, se "
-"kterými xsnow zachází jako s normálními okny: sníh se na nich sbírá. Zadáním "
-"vhodného čísla zde lze tomuto nežádoucímu chování předejít.\n"
-"Flag: -ignorebottom"
 
 msgid ""
 "Menu\n"
 "colors"
 msgstr ""
-"Barvy nabídky\n"
-"."
 
 msgid ""
 "Toggle between xsnow's own menu colors and standard menu colors.\n"
@@ -1412,34 +1361,22 @@ msgid ""
 "Deactivated: use default colors.\n"
 "Flags: -theme 1, -theme 0"
 msgstr ""
-"Přepínat mezi vlastními barvami nabídky xsnow a standardními barvami "
-"nabídky.\n"
-"Aktivováno: použít barvy xsnow.\n"
-"Deaktivováno: použít výchozí barvy.\n"
-"Flags: -theme 1, -theme 0"
 
 msgid ""
 "On all\n"
 "workspaces"
 msgstr ""
-"Na všech \n"
-" pracovních plochách"
 
 msgid ""
 "Use all workspaces to snow in.\n"
 "NOTE: this doesn't work properly in enlightenment.\n"
 "Flags: -allworkspaces 1, -allworkspaces 0"
 msgstr ""
-"K zasněžování použijte všechny pracovní prostory.\n"
-"POZNÁMKA: v osvícení to nefunguje správně.\n"
-"Flags: -allworkspaces 1, -allworkspaces 0"
 
 msgid ""
 "Below\n"
 "windows"
 msgstr ""
-"Pod \n"
-" okny"
 
 msgid ""
 "When activated, it will be snowing below your windows, else  it will be "
@@ -1450,23 +1387,14 @@ msgid ""
 "OK.\n"
 "Flag: -above"
 msgstr ""
-"Když je aktivován, bude sněžit pod vašimi okny, jinak bude sněžit i na vaše "
-"okna.\n"
-"V některých prostředích plochy, když sněží nad vašimi okny, nebudete moci "
-"kliknout na žádné okno.\n"
-"Proto, budete požádáni, abyste klikli na tlačítko, abyste se ujistili, že je "
-"vše v pořádku. \n"
-"Flag: -above"
 
 msgid ""
 "Click to\n"
 "confirm"
 msgstr ""
-"Kliknutím \n"
-" potvrďte"
 
 msgid "To make sure you can click."
-msgstr "Abyste se ujistili, že můžete kliknout."
+msgstr ""
 
 msgid ""
 "If you have more than one monitor, choose where you want snow falling. "
@@ -1474,63 +1402,46 @@ msgid ""
 "NOTE: when changing monitor, xsnow will restart.\n"
 "Flag: -screen"
 msgstr ""
-"Pokud máte více než jeden monitor, vyberte si, kde chcete, aby sníh padal. "
-"Vyberte 'všechny monitory', pokud chcete sníh na všech monitorech.\n"
-"POZNÁMKA: při výměně monitoru se xsnow restartuje.\n"
-"Flag: -screen"
 
 msgid "monitor 1"
-msgstr "monitor 1"
+msgstr ""
 
 msgid ""
 "Create\n"
 "outline"
 msgstr ""
-"Vytvořte\n"
-"obrys"
 
 msgid ""
 "To draw an outline around the snow window.\n"
 "Flag: -outline 1/0"
 msgstr ""
-"Chcete-li nakreslit obrys kolem okna sněhu.\n"
-"Flag: -outline 1/0"
 
 msgid ""
 "Use \n"
 "screenshots"
 msgstr ""
-"Použijte \n"
-" snímky obrazovky"
 
 msgid "Use screenshots for the location of windows. Experimental."
-msgstr "Pro umístění oken použijte snímky obrazovky. Experimentální."
+msgstr ""
 
 msgid ""
 "  \n"
 "  "
 msgstr ""
-"  \n"
-"  "
 
 msgid ""
 "Choose here the picture you want as background when  xscreensaver is "
 "active.\n"
 "Flag: -bg"
 msgstr ""
-"Zde vyberte obrázek, který chcete jako pozadí, když je xscreensaver "
-"aktivní.\n"
-"Flag: -bg"
 
 msgid "Choose background"
-msgstr "Vyberte pozadí"
+msgstr ""
 
 msgid ""
 "Activate xscreensaver.\n"
 "Click and don't touch mouse and keyboard for a few seconds..."
 msgstr ""
-"Aktivujte xscreensaver.\n"
-"Klikněte a několik sekund se nedotýkejte myši a klávesnice..."
 
 msgid ""
 "Settings for Xscreensaver. You can choose a background, and choose to use it "
@@ -1544,29 +1455,17 @@ msgid ""
 "See also the man page:\n"
 "man xsnow"
 msgstr ""
-"Nastavení pro Xscreensaver. Můžete si vybrat pozadí a rozhodnout se, zda ho "
-"použít nebo ne. \n"
-" Ujistěte se, že jste přidali řádek jako \n"
-" xsnow -root \n"
-" za řádek 'programs:' v souboru ~/.xscreensaver a spustíte xscreensaver-demo "
-"a vyberete si pro xsnow.\n"
-"Pro aktivaci xscreensaveru na příkazovém řádku:\n"
-"xscreensaver-command -activate\n"
-"Viz také manuálovou stránku:\n"
-"man xsnow"
 
 msgid "Xscreensaver: "
-msgstr "Xscreensaver: "
+msgstr ""
 
 msgid "Black"
-msgstr "Černá"
+msgstr ""
 
 msgid ""
 "When activated, the background will be black.\n"
 "Flag: -bg  (this button will be automatically desactivated when -bg is given)"
 msgstr ""
-"Po aktivaci bude pozadí černé. \n"
-"Flag: -bg  (this button will be automatically desactivated when -bg is given)"
 
 msgid ""
 " \n"
@@ -1579,184 +1478,21 @@ msgid ""
 " \n"
 " \n"
 msgstr ""
-" \n"
-" \n"
-" \n"
-" \n"
-" \n"
-" \n"
-" \n"
-" \n"
-" \n"
 
 msgid "en"
-msgstr "en"
+msgstr ""
 
 msgid "it"
-msgstr "to"
+msgstr ""
 
 #, c-format
 msgid "The system is too busy, suggest to lower 'cpu load' in 'settings'\n"
 msgstr ""
-"Systém je příliš zaneprázdněn, navrhněte snížit 'Faktor CPU' v 'Nastaveni'\n"
 
 #, c-format
 msgid " or have a look at 'snow': 'Intensity', 'Max # of flakes', ...\n"
 msgstr ""
-" nebo se podívejte na 'sníh': 'Intenzita', 'Maximálně # sněhových "
-"vloček', ...\n"
 
 #, c-format
 msgid " or specify a smaller number of birds in 'birds'\n"
-msgstr " nebo zadejte menší počet ptáků v 'ptactvo'\n"
-
-#~ msgid "Restart due to change of display settings...\n"
-#~ msgstr "Restartovat kvůli změně nastavení displeje...\n"
-
-#, c-format
-#~ msgid "Warning: '-auroraleft' is deprecated, using '-aurorax 25' .\n"
-#~ msgstr "Upozornění: '-auroraleft' je zastaralé, používá '-aurorax 25' .\n"
-
-#, c-format
-#~ msgid "Warning: '-auroramiddle' is deprecated, using '-aurorax 50' .\n"
-#~ msgstr "Upozornění: '-auroramiddle' je zastaralé, používá '-aurorax 50' .\n"
-
-#, c-format
-#~ msgid "Warning: '-auroraright' is deprecated, using '-aurorax 75' .\n"
-#~ msgstr "Upozornění: '-auroraright' je zastaralé, používá '-aurorax 75' .\n"
-
-#, c-format
-#~ msgid "For optimal resuts, add to your %s:\n"
-#~ msgstr "Pro optimální výsledky přidejte do svého %s:\n"
-
-#~ msgid "Use screenshots"
-#~ msgstr "Použijte snímky obrazovky"
-
-#~ msgid "Ignore large top windows"
-#~ msgstr "Ignorujte velká horní okna"
-
-#~ msgid ""
-#~ "Windows wider than 80 percent of the screen and closer to the top  than "
-#~ "the number in this widget will not collect snow.\n"
-#~ "In some cases, there are invisible windows near the top of the screen, "
-#~ "which are handled by xsnow as normal windows: snow is collected upon "
-#~ "them. By entering a suitable number here, this undesired behaviour can be "
-#~ "avoided.\n"
-#~ "Flag: -ignoretop\n"
-#~ "\n"
-#~ msgstr ""
-#~ "Okna širší než 80 procent obrazovky a blíže k horní části, než je číslo v "
-#~ "tomto widgetu, nebudou shromažďovat sníh.\n"
-#~ "V některých případech jsou v horní části obrazovky neviditelná okna, se "
-#~ "kterými xsnow zachází jako normální okna: sbírá se na nich sníh. Zadáním "
-#~ "vhodného čísla zde lze tomuto nežádoucímu chování předejít.\n"
-#~ "Flag: -ignoretop\n"
-#~ "\n"
-
-#~ msgid "Ignore large bottom windows"
-#~ msgstr "Ignorujte velká spodní okna"
-
-#~ msgid ""
-#~ "Windows wider than 80 percent of the screen and closer to the  bottom "
-#~ "than the number in this widget will not collect snow.\n"
-#~ "\n"
-#~ "In some cases, there are invisible windows near the bottom  of  the "
-#~ "screen, which are handled by xsnow as normal windows: snow is collected "
-#~ "upon them. By entering a suitable  number here, this undesired behaviour "
-#~ "can be avoided.\n"
-#~ "Flag: -ignorebottom"
-#~ msgstr ""
-#~ "Okna širší než 80 procent obrazovky a blíže ke dnu, než je číslo v tomto "
-#~ "widgetu, nebudou sbírat sníh.\n"
-#~ "\n"
-#~ "V některých případech jsou v dolní části obrazovky neviditelná okna, "
-#~ "která ovládá xsnow jako normální okna: sbírá se na nich sníh. Zadáním "
-#~ "vhodného čísla zde lze tomuto nežádoucímu chování předejít.\n"
-#~ "Flag: -ignorebottom"
-
-#, c-format
-#~ msgid "Using transparent window\n"
-#~ msgstr "Použití průhledného okna\n"
-
-#, c-format
-#~ msgid "Snowing in %#lx: %s %d+%d %dx%d\n"
-#~ msgstr "Sněží v %#lx: %s %d+%d %dx%d\n"
-
-#, c-format
-#~ msgid "Using double buffer: %#lx. %dx%d\n"
-#~ msgstr "Použití dvojité vyrovnávací paměti: %#lx. %dx%d\n"
-
-#~ msgid "Left"
-#~ msgstr "Vlevo, odjet"
-
-#~ msgid ""
-#~ "Place aurora left on the screen.\n"
-#~ "Flag: -auroraleft"
-#~ msgstr ""
-#~ "Umístěte polární záři vlevo na obrazovku. \n"
-#~ "Flag: -auroraleft"
-
-#~ msgid "Middle"
-#~ msgstr "Střední"
-
-#~ msgid ""
-#~ "Place aurora in the middle of the screen.\n"
-#~ "Flag: -auroramiddle"
-#~ msgstr ""
-#~ "Umístěte polární záři doprostřed obrazovky. \n"
-#~ "Flag: -auroramiddle"
-
-#~ msgid "Right"
-#~ msgstr "Že jo"
-
-#~ msgid ""
-#~ "Place aurora in the right of the screen.\n"
-#~ "Flag: -auroraright"
-#~ msgstr ""
-#~ "Umístěte polární záři na pravou stranu obrazovky. \n"
-#~ "Flag: -auroraright"
-
-#~ msgid "Base:"
-#~ msgstr "Základna:"
-
-#~ msgid "window type etc."
-#~ msgstr "typ okna atd."
-
-#~ msgid "Donate"
-#~ msgstr "Darovat"
-
-#~ msgid ""
-#~ "Donate one euro or so to inspire the maintainer of xsnow, here is a "
-#~ "paypal link. "
-#~ msgstr ""
-#~ "Darujte jedno euro nebo tak, abyste inspirovali správce xsnow, zde je "
-#~ "odkaz na paypal. "
-
-#~ msgid ""
-#~ "If set, use two colors.\n"
-#~ "Flags: -enablesc2"
-#~ msgstr ""
-#~ "Pokud je nastaveno, použijte dvě barvy. \n"
-#~ "Flags: -enablesc2"
-
-#~ msgid "2nd color:"
-#~ msgstr "2. barva:"
-
-#, c-format
-#~ msgid "XWinInfo failed\n"
-#~ msgstr "XWinInfo se nezdařilo \n"
-
-#, c-format
-#~ msgid "Force snow on root: window: %#lx, depth: %d\n"
-#~ msgstr "Vynutit sníh na kořen: okno: %#lx, hloubka: %d\n"
-
-#, c-format
-#~ msgid ""
-#~ "NOTE: you probably need to tweak 'Lift snow on windows' in the 'settings' "
-#~ "panel.\n"
-#~ msgstr ""
-#~ "POZNÁMKA: Pravděpodobně budete muset vyladit 'Zvedat sníh na okna' v "
-#~ "panelu 'nastavení'.\n"
-
-#~ msgid "Force a gust of wind immediately.\n"
-#~ msgstr "Okamžitě vynuťte poryv větru.\n"
+msgstr ""

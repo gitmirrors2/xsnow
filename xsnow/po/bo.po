@@ -1,14 +1,14 @@
 # # Sometimes the translations contain rubbish, please replace them.
-# # 'abc_1000' \n
-# # 'abc_1001' xscreensaver
-# # 'abc_1002' Xscreensaver
-# # 'abc_1003' xsnow
-# # 'abc_1004' XsnoW
-# # 'abc_1005' Xsnow
-# # 'abc_1006' &#8195;
-# # 'abc_1007' %l#x
-# # 'abc_1008' Rick Jansen
-# # 'abc_1009' XSNOW
+# # 'abc_1000' XsnoW
+# # 'abc_1001' XSNOW
+# # 'abc_1002' Xsnow
+# # 'abc_1003' %l#x
+# # 'abc_1004' Xscreensaver
+# # 'abc_1005' &#8195;
+# # 'abc_1006' \n
+# # 'abc_1007' Rick Jansen
+# # 'abc_1008' xsnow
+# # 'abc_1009' xscreensaver
 # Language for xsnow
 # Copyright (C) 2023 Willem Vermin
 # Willem Vermin <wvermin@gmail.com>, 2023
@@ -18,9 +18,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: xsnow 3.9.2~pre02\n"
-"Report-Msgid-Bugs-To: Willem Vermin wvermin@gmail.com\n"
-"POT-Creation-Date: 2026-10-19 15:02+0200\n"
-"PO-Revision-Date: 2026-10-19 15:02+0200\n"
+"Report-Msgid-Bugs-To: wvermin@gmail.com\n"
+"POT-Creation-Date: 2026-11-28 15:27+0100\n"
+"PO-Revision-Date: 2026-11-28 15:27+0100\n"
 "Last-Translator: Willem Vermin wvermin@gmail.com\n"
 "Language-Team: None\n"
 "Language: bo\n"
@@ -605,8 +605,8 @@ msgstr "འཁོར་རྒྱུག:"
 msgid ""
 "Rotation speed of snow flakes: the higher the faster.\n"
 "Flag: -flakerotation"
-msgstr "གངས་ཀྱི་ཕྲེང་བ་འཁོར་སྐྱོད་ཀྱི་མགྱོགས་ཚད། "
-"ཇི་ཙམ་མཐོ་ན་དེ་ཙམ་གྱིས་མགྱོགས་པོ་ཡོད།\n"
+msgstr ""
+"གངས་ཀྱི་ཕྲེང་བ་འཁོར་སྐྱོད་ཀྱི་མགྱོགས་ཚད། ཇི་ཙམ་མཐོ་ན་དེ་ཙམ་གྱིས་མགྱོགས་པོ་ཡོད།\n"
 "Flag: -flakerotation"
 
 msgid "Snow"
@@ -1081,8 +1081,12 @@ msgstr ""
 msgid "Position:"
 msgstr "གནས:"
 
-msgid "X-position:"
-msgstr "X-གནས་སྟངས།"
+msgid ""
+"Vertical position of moon if speed equals 0.\n"
+"Flag: -moony"
+msgstr ""
+"གལ་ཏེ་མགྱོགས་ཚད་0དང་འདྲ་ན་ཟླ་བའི་ལངས་པའི་གནས་བབ།\n"
+"Flag: -moony"
 
 msgid "Y-position"
 msgstr "Y-གནས་ཚུལ།"
@@ -1094,12 +1098,35 @@ msgstr ""
 "གལ་ཏེ་མགྱོགས་ཚད་0དང་འདྲ་ན་ཟླ་བའི་ཐད་སྙོམས་གནས་བབ།\n"
 "Flag: -moonx"
 
+msgid "X-position:"
+msgstr "X-གནས་སྟངས།"
+
 msgid ""
-"Vertical position of moon if speed equals 0.\n"
-"Flag: -moony"
+"Phase of moon.\n"
+"Flag: -moonphase"
 msgstr ""
-"གལ་ཏེ་མགྱོགས་ཚད་0དང་འདྲ་ན་ཟླ་བའི་ལངས་པའི་གནས་བབ།\n"
-"Flag: -moony"
+"ཟླ་བའི་དུས་རིམ།\n"
+"Flag: -moonphase"
+
+msgid "&#127764; &#127763; &#127762;"
+msgstr "&#༡༢༧༧༦༤; &#༡༢༧༧༦༣; &#༡༢༧༧༦༢;"
+
+msgid "&#127769;"
+msgstr "&#༡༢༧༧༦༩;"
+
+msgid ""
+"Postion of sun.\n"
+"Flags: -sunposition"
+msgstr ""
+"ཉི་མའི་གནས་ཡུལ།\n"
+"Flags: -sunposition"
+
+msgid ""
+"Choose north or south hemisphere.\n"
+"Flags: -moonns"
+msgstr ""
+"བྱང་ཕྱོགས་ཡང་ན་ལྷོ་ཕྱེད་ཀ་འདེམས།\n"
+"Flags: -moonns"
 
 msgid "Celestials"
 msgstr "གནམ་གཤིས་རིགས།"

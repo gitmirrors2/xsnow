@@ -41,13 +41,13 @@
    if (!Flags.Moon || !WorkspaceActive()) return TRUE
 
 static int  do_umoon(void *);
-static void init_moon_surface(void);
 static void init_halo_surface(void);
 static void halo_draw(cairo_t *cr);
 static void halo_erase(void);
 static void handle_moon_speed(void);
 static void handle_moonx(void);
 static void handle_moony(void);
+static void init_moon_phase(void);
 
 static cairo_surface_t *moon_surface = NULL;
 static cairo_surface_t *halo_surface = NULL;
@@ -64,12 +64,6 @@ void moon_init(void)
    moonScale = (float)Flags.Scale*0.01*global.WindowScale;
    init_moon_surface();
    add_to_mainloop(PRIORITY_DEFAULT, time_umoon, do_umoon);
-   /*
-      if (global.SnowWinWidth > 400*moonScale)
-      {
-      global.moonX = moonScale*200+drand48()*(global.SnowWinWidth - 400*moonScale - 2*global.moonR);
-      }
-      */
    global.moonX = (global.SnowWinWidth-2*global.moonR)*drand48();
    global.moonY = global.moonR + drand48()*global.moonR;
    handle_moon_speed();
@@ -78,38 +72,82 @@ void moon_init(void)
 
 int moon_draw(cairo_t *cr)
 {
-//#define moonturn
-#ifdef moonturn
-   // used as an exercise for creating rotating flakes
-   if(scaleok == 0) // wait until moon_ui got the correct scale
-      return TRUE;
-   LEAVE_IF_INACTIVE;
-   static double angle = 0;
-   angle += 0.04;
-   P("angle: %lf\n",angle);
-   P("moon_draw %d %d %d\n",global.counter++,(int)global.moonX,(int)global.moonY);
-   cairo_save(cr);
-   cairo_translate(cr,global.moonX+global.moonR,global.moonY+global.moonR);
-   cairo_rotate(cr,angle);
-   cairo_set_source_surface (cr, moon_surface, -global.moonR, -global.moonR);
-   my_cairo_paint_with_alpha(cr,ALPHA);
-   OldmoonX = global.moonX;
-   OldmoonY = global.moonY;
-   cairo_restore(cr);
-   halo_draw(cr);
-   return TRUE;
-#else
    if(scaleok == 0) // wait until moon_ui got the correct scale
       return TRUE;
    LEAVE_IF_INACTIVE;
    P("moon_draw %d %d %d\n",global.counter++,(int)global.moonX,(int)global.moonY);
-   cairo_set_source_surface (cr, moon_surface, global.moonX, global.moonY);
-   my_cairo_paint_with_alpha(cr,ALPHA);
+   if (0 && Flags.EarthNS)
+   {
+      cairo_save(cr);
+      cairo_translate(cr,global.moonX+global.moonR,global.moonY+global.moonR);
+      cairo_rotate(cr,M_PI);
+      cairo_set_source_surface (cr, moon_surface, -global.moonR, -global.moonR);
+      my_cairo_paint_with_alpha(cr,ALPHA);
+      cairo_restore(cr);
+   }
+   else
+   {
+      cairo_set_source_surface (cr, moon_surface, global.moonX, global.moonY);
+      my_cairo_paint_with_alpha(cr,ALPHA);
+   }
    OldmoonX = global.moonX;
    OldmoonY = global.moonY;
    halo_draw(cr);
    return TRUE;
-#endif
+}
+
+void init_moon_phase()
+{
+   P("init_moon_phase %d\n",Flags.MoonPhase);
+   static double d1[] = {0.01, 0.04, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.6, 0.7, 0.8, 0.9, 1.1, 1.2, 1.5, 2.0, 2.7, 3.0, 4.0, 5.0, 6.0};
+   const int m = sizeof(d1)/sizeof(d1[0]);
+   static int n;
+   static double *d = NULL;
+   static int *p;
+   if (d == NULL)
+   {
+      d = malloc(sizeof(double)*(m*4+4));
+      p = malloc(sizeof(int   )*(m*4+4));
+      n = m*4+4;
+      P("m,n: %d %d\n",m,n);
+      const double half = 100;
+      for (int i=0; i<m; i++)
+      {
+	 d[i] = d1[i];
+	 p[i] = 1;
+      }
+      d[m] = half;
+      p[m] = 1;
+      d[m+1] = half;
+      p[m+1] = 1;
+      for (int i=0; i<m; i++)
+      {
+	 d[i+2+m] = -d1[m-i-1];
+	 p[i+2+m] = 1;
+      }
+      for (int i = 0; i<m; i++)
+      {
+	 d[i+2+2*m] = d1[i];
+	 p[i+2+2*m] = 0;
+      }
+      d[3*m+2] = half;
+      p[3*m+2] = 0;
+      d[3*m+3] = half;
+      p[3*m+3] = 0;
+      for (int i = 0; i<m; i++)
+      {
+	 d[i+3*m+4] = -d1[m-i-1];
+	 p[i+3*m+4] = 0;
+      }
+   }
+   if (Flags.MoonPhase < 0)
+      Flags.MoonPhase = 0;
+   if (Flags.MoonPhase >= n)
+      Flags.MoonPhase = n-1;
+   // if n is not equal to 100, have a look at other places too
+
+   global.moonD = d[Flags.MoonPhase]*global.moonR;
+   global.moonP = p[Flags.MoonPhase];
 }
 
 int moon_erase(int force)
@@ -163,6 +201,9 @@ void moon_ui()
    UIDO(Moon        ,moon_erase(1);        );
    UIDO(MoonSize    ,init_moon_surface();  );
    UIDO(MoonColor   ,init_moon_surface();  );
+   UIDO(EarthNS     ,init_moon_surface();  );
+   UIDO(MoonPhase   ,init_moon_surface();  );
+   UIDO(SunPosition ,init_moon_surface();  );
    UIDO(HaloBright  ,init_halo_surface();  );
 
    static int prevw = 0;
@@ -188,17 +229,23 @@ void moon_ui()
    }
 }
 
-static void init_moon_surface()
+void init_moon_surface()
 {
-   P("init_moon_surface %d\n",Flags.MoonColor);
+   P("init_moon_surface %d\n",Flags.EarthNS);
    const GdkInterpType interpolation = GDK_INTERP_HYPER; 
 
    if (Flags.MoonColor < 0)
       Flags.MoonColor = 0;
    if (Flags.MoonColor > 1)
       Flags.MoonColor = 1;
+
+   if (Flags.EarthNS < 0)
+      Flags.EarthNS = 0;
+   if (Flags.EarthNS > 1)
+      Flags.EarthNS = 1;
+
    int whichmoon = Flags.MoonColor;
-   static GdkPixbuf *pixbuf, *pixbufscaled;
+   static GdkPixbuf *pixbuf, *pixbufscaled, *pixbufscaledrot;
    pixbuf = xpm2gdk(global.display, (char **)moons_xpm[whichmoon], NULL);
    // standard moon is some percentage of window width
    const float p = 30.0;
@@ -210,9 +257,52 @@ static void init_moon_surface()
    if (w < 1) { w = 1; h = 1;}
    if (w == 1 && h == 1) h = 2;
    pixbufscaled = gdk_pixbuf_scale_simple(pixbuf,w,h,interpolation);
-   moon_surface = gdk_cairo_surface_create_from_pixbuf (pixbufscaled, 0, NULL);
+
+   static int rotation[] = {GDK_PIXBUF_ROTATE_NONE,GDK_PIXBUF_ROTATE_UPSIDEDOWN};
+
+   pixbufscaledrot = gdk_pixbuf_rotate_simple(pixbufscaled,rotation[Flags.EarthNS]);
+   moon_surface = gdk_cairo_surface_create_from_pixbuf (pixbufscaledrot, 0, NULL);
+   init_moon_phase();
+   if (Flags.SunPosition < 0)
+      Flags.SunPosition = 0;
+   if (Flags.SunPosition > 180)
+      Flags.SunPosition = 180;
+   {
+      double r = global.moonR;
+      double beta = Flags.SunPosition/180.0*M_PI; // angle of phase of moon
+      double d = global.moonD; // the smaller, the tinier the moon will be
+
+      // we draw a circle, midpoint at d, radius rr
+      double rr = sqrt(d*d + r*r);
+
+      cairo_t *crmoon = cairo_create(moon_surface);
+      cairo_translate(crmoon,r,r);
+      cairo_rotate(crmoon,beta);
+      cairo_set_source_rgba(crmoon, 1, 1, 1, 1);
+      if (d > 0)
+      {
+	 if(global.moonP)
+	    cairo_set_operator(crmoon,CAIRO_OPERATOR_CLEAR);
+	 else
+	    cairo_set_operator(crmoon,CAIRO_OPERATOR_DEST_IN);
+	 cairo_arc(crmoon,d,0,rr,-M_PI,M_PI);
+	 cairo_fill(crmoon);
+      }
+      else
+      {
+	 if(global.moonP)
+	    cairo_set_operator(crmoon,CAIRO_OPERATOR_DEST_IN);
+	 else
+	    cairo_set_operator(crmoon,CAIRO_OPERATOR_CLEAR);
+	 cairo_arc(crmoon,d,0,rr,-M_PI,M_PI);
+	 cairo_fill(crmoon);
+      }
+      cairo_surface_flush(moon_surface);
+      cairo_destroy(crmoon);
+   }
    g_clear_object(&pixbuf);
    g_clear_object(&pixbufscaled);
+   g_clear_object(&pixbufscaledrot);
    init_halo_surface();
    if (!global.IsDouble)
       ClearScreen();
@@ -311,7 +401,14 @@ void halo_draw(cairo_t *cr)
    double yc = global.moonY + global.moonR;
 
    cairo_set_source_surface(cr, halo_surface, xc-haloR, yc-haloR);
-   my_cairo_paint_with_alpha(cr, ALPHA);
+   double x = Flags.MoonPhase;
+   if (Flags.MoonPhase <= 50)
+      x = Flags.MoonPhase;
+   else
+      x = 99-Flags.MoonPhase;
+   x = x*0.02;
+   x = 0.8*x + 0.2;
+   my_cairo_paint_with_alpha(cr, x*ALPHA);
 }
 
 void halo_erase()

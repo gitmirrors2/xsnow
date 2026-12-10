@@ -1,14 +1,14 @@
 # # Sometimes the translations contain rubbish, please replace them.
-# # 'abc_1000' Xsnow
-# # 'abc_1001' Xscreensaver
-# # 'abc_1002' &#8195;
-# # 'abc_1003' xscreensaver
-# # 'abc_1004' %l#x
-# # 'abc_1005' \n
+# # 'abc_1000' XsnoW
+# # 'abc_1001' Rick Jansen
+# # 'abc_1002' xscreensaver
+# # 'abc_1003' xsnow
+# # 'abc_1004' \n
+# # 'abc_1005' Xsnow
 # # 'abc_1006' XSNOW
-# # 'abc_1007' XsnoW
-# # 'abc_1008' xsnow
-# # 'abc_1009' Rick Jansen
+# # 'abc_1007' &#8195;
+# # 'abc_1008' %l#x
+# # 'abc_1009' Xscreensaver
 # Language for xsnow
 # Copyright (C) 2023 Willem Vermin
 # Willem Vermin <wvermin@gmail.com>, 2023
@@ -18,9 +18,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: xsnow-3.9.1~pre05\n"
-"Report-Msgid-Bugs-To: Willem Vermin wvermin@gmail.com\n"
-"POT-Creation-Date: 2026-10-19 15:02+0200\n"
-"PO-Revision-Date: 2026-10-19 15:02+0200\n"
+"Report-Msgid-Bugs-To: wvermin@gmail.com\n"
+"POT-Creation-Date: 2026-11-28 15:27+0100\n"
+"PO-Revision-Date: 2026-11-28 15:27+0100\n"
 "Last-Translator: Willem Vermin wvermin@gmail.com\n"
 "Language-Team: None\n"
 "Language: no\n"
@@ -597,7 +597,8 @@ msgstr "Rotasjon:"
 msgid ""
 "Rotation speed of snow flakes: the higher the faster.\n"
 "Flag: -flakerotation"
-msgstr "Rotasjonshastighet for snøflak: jo høyere jo raskere.\n"
+msgstr ""
+"Rotasjonshastighet for snøflak: jo høyere jo raskere.\n"
 "Flag: -flakerotation"
 
 msgid "Snow"
@@ -1074,8 +1075,12 @@ msgstr ""
 msgid "Position:"
 msgstr "Posisjon:"
 
-msgid "X-position:"
-msgstr "X-posisjon:"
+msgid ""
+"Vertical position of moon if speed equals 0.\n"
+"Flag: -moony"
+msgstr ""
+"Vertikal posisjon av månen hvis hastigheten er lik 0.\n"
+"Flag: -moony"
 
 msgid "Y-position"
 msgstr "Y-posisjon"
@@ -1087,12 +1092,35 @@ msgstr ""
 "Horisontal posisjon av månen hvis hastigheten er lik 0.\n"
 "Flag: -moonx"
 
+msgid "X-position:"
+msgstr "X-posisjon:"
+
 msgid ""
-"Vertical position of moon if speed equals 0.\n"
-"Flag: -moony"
+"Phase of moon.\n"
+"Flag: -moonphase"
 msgstr ""
-"Vertikal posisjon av månen hvis hastigheten er lik 0.\n"
-"Flag: -moony"
+"Månefase.\n"
+"Flag: -moonphase"
+
+msgid "&#127764; &#127763; &#127762;"
+msgstr "&#127764; &#127763; &#127762;"
+
+msgid "&#127769;"
+msgstr "&#127769;"
+
+msgid ""
+"Postion of sun.\n"
+"Flags: -sunposition"
+msgstr ""
+"Posisjon av sun.\n"
+"Flags: -sunposition"
+
+msgid ""
+"Choose north or south hemisphere.\n"
+"Flags: -moonns"
+msgstr ""
+"Velg nord eller sør halvkule.\n"
+"Flags: -moonns"
 
 msgid "Celestials"
 msgstr "Himmelrike"

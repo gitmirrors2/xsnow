@@ -1,14 +1,14 @@
 # # Sometimes the translations contain rubbish, please replace them.
-# # 'abc_1000' XsnoW
-# # 'abc_1001' %l#x
-# # 'abc_1002' Rick Jansen
-# # 'abc_1003' Xscreensaver
-# # 'abc_1004' \n
-# # 'abc_1005' xscreensaver
-# # 'abc_1006' XSNOW
+# # 'abc_1000' xscreensaver
+# # 'abc_1001' \n
+# # 'abc_1002' %l#x
+# # 'abc_1003' Rick Jansen
+# # 'abc_1004' XsnoW
+# # 'abc_1005' &#8195;
+# # 'abc_1006' Xscreensaver
 # # 'abc_1007' Xsnow
-# # 'abc_1008' &#8195;
-# # 'abc_1009' xsnow
+# # 'abc_1008' xsnow
+# # 'abc_1009' XSNOW
 # Language for xsnow
 # Copyright (C) 2023 Willem Vermin
 # Willem Vermin <wvermin@gmail.com>, 2023
@@ -19,8 +19,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xsnow-3.9.1~pre05\n"
 "Report-Msgid-Bugs-To: Willem Vermin wvermin@gmail.com\n"
-"POT-Creation-Date: 2026-10-19 15:02+0200\n"
-"PO-Revision-Date: 2026-10-19 15:02+0200\n"
+"POT-Creation-Date: 2026-11-28 15:27+0100\n"
+"PO-Revision-Date: 2026-11-28 15:27+0100\n"
 "Last-Translator: Willem Vermin wvermin@gmail.com\n"
 "Language-Team: None\n"
 "Language: uk\n"
@@ -605,8 +605,8 @@ msgstr "Обертання:"
 msgid ""
 "Rotation speed of snow flakes: the higher the faster.\n"
 "Flag: -flakerotation"
-msgstr "Швидкість обертання снігових пластівців: чим вище, тим "
-"швидше.\n"
+msgstr ""
+"Швидкість обертання снігових пластівців: чим вище, тим швидше.\n"
 "Flag: -flakerotation"
 
 msgid "Snow"
@@ -1083,8 +1083,12 @@ msgstr ""
 msgid "Position:"
 msgstr "Посада:"
 
-msgid "X-position:"
-msgstr "Х-позиція:"
+msgid ""
+"Vertical position of moon if speed equals 0.\n"
+"Flag: -moony"
+msgstr ""
+"Вертикальне положення місяця, якщо швидкість дорівнює 0.\n"
+"Flag: -moony"
 
 msgid "Y-position"
 msgstr "Y-положення"
@@ -1096,12 +1100,32 @@ msgstr ""
 "Горизонтальне положення місяця, якщо швидкість дорівнює 0.\n"
 "Flag: -moonx"
 
+msgid "X-position:"
+msgstr "Х-позиція:"
+
 msgid ""
-"Vertical position of moon if speed equals 0.\n"
-"Flag: -moony"
-msgstr ""
-"Вертикальне положення місяця, якщо швидкість дорівнює 0.\n"
-"Flag: -moony"
+"Phase of moon.\n"
+"Flag: -moonphase"
+msgstr "Фаза місяця.\n"
+"Flag: -moonphase"
+
+msgid "&#127764; &#127763; &#127762;"
+msgstr "&#127764; &#127763; &#127762;"
+
+msgid "&#127769;"
+msgstr "&#127769;"
+
+msgid ""
+"Postion of sun.\n"
+"Flags: -sunposition"
+msgstr "Положення sun.\n"
+"Flags: -sunposition"
+
+msgid ""
+"Choose north or south hemisphere.\n"
+"Flags: -moonns"
+msgstr "Виберіть північну або південну півкулю.\n"
+"Flags: -moonns"
 
 msgid "Celestials"
 msgstr "Небожителі"

@@ -1,14 +1,14 @@
 # # Sometimes the translations contain rubbish, please replace them.
-# # 'abc_1000' Rick Jansen
-# # 'abc_1001' xscreensaver
-# # 'abc_1002' \n
-# # 'abc_1003' xsnow
-# # 'abc_1004' Xsnow
+# # 'abc_1000' %l#x
+# # 'abc_1001' Xsnow
+# # 'abc_1002' XSNOW
+# # 'abc_1003' Xscreensaver
+# # 'abc_1004' &#8195;
 # # 'abc_1005' XsnoW
-# # 'abc_1006' XSNOW
-# # 'abc_1007' %l#x
-# # 'abc_1008' Xscreensaver
-# # 'abc_1009' &#8195;
+# # 'abc_1006' xsnow
+# # 'abc_1007' Rick Jansen
+# # 'abc_1008' \n
+# # 'abc_1009' xscreensaver
 # Language for xsnow
 # Copyright (C) 2023 Willem Vermin
 # Willem Vermin <wvermin@gmail.com>, 2023
@@ -18,9 +18,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: xsnow-3.9.1~pre05\n"
-"Report-Msgid-Bugs-To: Willem Vermin wvermin@gmail.com\n"
-"POT-Creation-Date: 2026-10-19 15:02+0200\n"
-"PO-Revision-Date: 2026-10-19 15:02+0200\n"
+"Report-Msgid-Bugs-To: wvermin@gmail.com\n"
+"POT-Creation-Date: 2026-11-28 15:27+0100\n"
+"PO-Revision-Date: 2026-11-28 15:27+0100\n"
 "Last-Translator: Willem Vermin wvermin@gmail.com\n"
 "Language-Team: None\n"
 "Language: hu\n"
@@ -610,8 +610,8 @@ msgstr "Forgás:"
 msgid ""
 "Rotation speed of snow flakes: the higher the faster.\n"
 "Flag: -flakerotation"
-msgstr "A hópelyhek forgási sebessége: minél nagyobb, annál "
-"gyorsabb.\n"
+msgstr ""
+"A hópelyhek forgási sebessége: minél nagyobb, annál gyorsabb.\n"
 "Flag: -flakerotation"
 
 msgid "Snow"
@@ -1090,8 +1090,12 @@ msgstr ""
 msgid "Position:"
 msgstr "Pozíció:"
 
-msgid "X-position:"
-msgstr "X-pozíció:"
+msgid ""
+"Vertical position of moon if speed equals 0.\n"
+"Flag: -moony"
+msgstr ""
+"A Hold függőleges helyzete, ha a sebesség 0. \n"
+"Flag: -moony"
 
 msgid "Y-position"
 msgstr "Y-pozíció"
@@ -1103,12 +1107,35 @@ msgstr ""
 "A Hold vízszintes helyzete, ha a sebesség 0. \n"
 "Flag: -moonx"
 
+msgid "X-position:"
+msgstr "X-pozíció:"
+
 msgid ""
-"Vertical position of moon if speed equals 0.\n"
-"Flag: -moony"
+"Phase of moon.\n"
+"Flag: -moonphase"
 msgstr ""
-"A Hold függőleges helyzete, ha a sebesség 0. \n"
-"Flag: -moony"
+"Holdfázis.\n"
+"Flag: -moonphase"
+
+msgid "&#127764; &#127763; &#127762;"
+msgstr "&#127764; &#127763; &#127762;"
+
+msgid "&#127769;"
+msgstr "&#127769;"
+
+msgid ""
+"Postion of sun.\n"
+"Flags: -sunposition"
+msgstr ""
+"Napállás.\n"
+"Flags: -sunposition"
+
+msgid ""
+"Choose north or south hemisphere.\n"
+"Flags: -moonns"
+msgstr ""
+"Válassza ki az északi vagy a déli féltekét.\n"
+"Flags: -moonns"
 
 msgid "Celestials"
 msgstr "Égiek"
